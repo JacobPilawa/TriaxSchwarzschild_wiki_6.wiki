@@ -71,7 +71,6 @@
 |only specz   |[[images/250923/cumulative_all_catalogs_with_specz.png]]|[[images/250923/mstar_cumulative_3x1.png]]|
 |all redshifts (specz > photoz)|[[images/250923/cumulative_all_catalogs_with_allz_hist.png]]|[[images/250923/mstar_cumulative_3x1_allz_hist.png]]|
 
-
 #### Value Added Catalog Cross Matching
 
 * The value added catalog from Siduek+24 contains 1337250 additional galaxies, and currently trying to match the full DESI DR9 with this value-added catalog. Will report back soon.
