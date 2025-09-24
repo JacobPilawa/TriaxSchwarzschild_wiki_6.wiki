@@ -73,10 +73,11 @@
 
 #### Value Added Catalog Cross Matching
 
-* The value added catalog from Siduek+24 contains 1337250 additional galaxies, and currently trying to match the full DESI DR9 with this value-added catalog. Will report back soon.
-* for desi only:
-	* scatter plot of photo vs spec z 
-	* m* distribution for galaxies with z_spec (above M*>1e7)
+* The value added catalog from Siduek+24 contains 1337250 additional galaxies, and currently trying to match the full DESI DR9 with this value-added catalog. I've done some preliminary matching of the two catalogs, and at least for the targets I'm reasonably confident for so far, there appears to be quite decent agreement between the DESI reported logMstar and the value added logMstar. Working to quantify this now, but here's a comparison of the two:
+	* Note that there are a few issues coming up in the matching of targets, so this shows only galaxies which have a much within 0.1 arcsec between the two catalogs (about 70% of targets)
 	
-	
-	
+|Value Added Comparison|
+|---|
+|[[images/250923/value_added_versus_desi_stellar_masses.png]]|
+
+
