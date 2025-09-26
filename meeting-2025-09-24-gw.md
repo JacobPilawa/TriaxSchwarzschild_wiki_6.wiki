@@ -16,3 +16,10 @@
 |[[images/250924/reproducing_zou_figure1.png]]|
 
 
+## Mass Functions
+
+* I've tried to take the HSC-SSP, DESDR2, and DESIDR9 catalogs and turn them into stellar mass functions. I'm a bit uncertain about my process, but this is what I did:
+
+```math
+\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+```
