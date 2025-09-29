@@ -18,8 +18,79 @@
 
 ## Mass Functions
 
-* I've tried to take the HSC-SSP, DESDR2, and DESIDR9 catalogs and turn them into stellar mass functions. I'm a bit uncertain about my process, but this is what I did:
+* I've tried to turn the three catalogs into their own GSMFs using this procedure.
+	* Basing this off of the procedure outlined here: https://academic.oup.com/mnras/article/459/2/2150/2595150
+	
+
+#### 1. Redshift Selection
+
+* Every galaxy has a photoz measurement; some of them have a specz measurement as well. Where available, I take the specz measurement to be the "truth." If there's no specz measurement, I take the photoz. 
+* I then select only galaxies falling between z=0 and z=0.1.
+
+
+#### 2. Stellar Mass Binning
+
+* I then bin the galaxies into log mass bins of width ΔlogM = 0.2 dex:
 
 ```math
-\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+\Phi(\log M) \equiv \frac{N(\log M)}{V_\text{eff}\,\Delta \log M}
 ```
+
+where 
+
+* N(log M) = number of galaxies in that bin  
+* V_eff = effective comoving survey volume available to galaxies of that stellar mass.
+
+
+#### 3. Vmax/Veff calculation
+
+* For each galaxy, I calculate the maximum redshift at which it would still be detected given the r-band 5sigma depth of each survey. I calculate this via:
+
+```math
+D_{L,\max} = 10^{\frac{m_\text{lim} - M + 5}{5}}~\text{pc}
+```
+
+where mlim is the limiting r-band magnitude of the survey and M is the absolute r-band magnitude reported in the catalogs I've downloaded. 
+
+* I then invert D_L(z) to find the maximum redshift at which the galaxy is still detectable, assuming H0=70 and Om0=0.3, and compute the accessible comoving volume for this galaxy:
+
+```math
+V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\text{sky}
+```
+
+#### 4. Number Density Estimate
+
+* I can then estimate the number density via:
+
+
+```math
+\Phi(\log M) = \frac{1}{\Delta \log M} \sum_{i \in \text{bin}} \frac{1}{V_{\max,i}}
+```
+
+#### 5. Error Estimates
+
+* Uncertainties on each mass bin are computed as:
+
+
+```math
+\sigma_\Phi = \frac{1}{\Delta \log M} 
+\sqrt{ \sum_{i \in \text{bin}} \frac{1}{V_{\max,i}^2} }
+```
+
+
+### Results
+
+* Some relevant information for each of the surveys (taken from Zou+22):
+	* HSC-SSP: Survey Area = 1128 deg^2; 5sigma depths: g=26.5, r=26.5, i=26.2, z=25.2, y=24.4
+	* DES: Survey Area = 5194 deg^2; 5sigma depths: g=25.4, r=25.1, i=24.5, z=23.8, Y=22.4
+	* DESI: Survey Area = 19876 deg^2; 5sigma depths = g = 24.7, r = 23.9, z = 23.0, W1 = 20.7, W2 = 20.0
+	
+* For those parameters, here are the z=[0,0.1] GSMFs that I've computed:
+	* GSMF with all galaxies
+	* GSMF for galaxies with specz measurements only
+
+|All Galaxies|Specz Measurements Only|
+|---|---|
+|[[images/250924/vmax_method_combined.png]]|[[images/250924/vmax_method_combined_specz_only.png]]|
+
+
