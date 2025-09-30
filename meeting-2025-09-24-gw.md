@@ -119,7 +119,7 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 |---|---|---|
 |[[images/250924/MLIM_RESULTS_hscpdr3_wide_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desdr2_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desidr9_galaxy_cspcat.png]]|
 
-* I'd probably get the most value by further trimming away the full catalog to some higher quality sources? Not exactly sure how I might make this more in line with some of the curves presented [here](https://ui.adsabs.harvard.edu/abs/2007ApJS..172...70L/abstract) for example. 
+* I'd probably get the most value by further trimming away the full catalog to some higher quality sources? Not exactly sure how I might make this more in line with some of the curves presented [here](https://www.aanda.org/articles/aa/full_html/2010/15/aa13020-09/aa13020-09.html) for example. 
 
 ---
 
