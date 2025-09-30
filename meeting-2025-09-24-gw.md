@@ -119,6 +119,12 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 |---|---|---|
 |[[images/250924/MLIM_RESULTS_hscpdr3_wide_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desdr2_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desidr9_galaxy_cspcat.png]]|
 
+* And here's a second version of these plots I made with the "fiducial" 20% faint fraction and 95% completeness:
+
+|HSCSSPDR3|DESDR2|DESIDR9|
+|---|---|---|
+|[[images/250924/hscssp_z_vs_stellar_mass.png]]|[[images/250924/desdr2_z_vs_stellar_mass.png]]|[[images/250924/desidr9_z_vs_stellar_mass.png]]|
+
 * I'd probably get the most value by further trimming away the full catalog to some higher quality sources? Not exactly sure how I might make this more in line with some of the curves presented [here](https://www.aanda.org/articles/aa/full_html/2010/15/aa13020-09/aa13020-09.html) for example. 
 
 ---
