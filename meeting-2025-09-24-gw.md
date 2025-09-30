@@ -94,3 +94,32 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 |[[images/250924/vmax_method_combined.png]]|[[images/250924/vmax_method_combined_specz_only.png]]|
 
 
+
+## Completeness Questions
+
+* One of the important things I haven't been considering up until now is the completeness (in stellar mass) of these catalogs, so I've been trying to quantify this a bit.
+* It seems like most folks use the approach outlined in [Pozzetti (2010)](https://www.aanda.org/articles/aa/full_html/2010/15/aa13020-09/aa13020-09.html). Here's a brief description of this method:
+	* Note some of the subsequent follow-ups have made additional cuts based on color which I haven't incoprorated here, but that could be something to add in the future. Ok, now for a summary of the method:
+	
+* To compute a minimum mass M_{min}, above which the GSMF is essentially complete because all types of galaxies are potentially observable above this mass, we:
+
+1. Calculate the limiting stellar mass (M_{lim}) of each galaxy, i.e., the mass it would have, at its redshift (specz or photoz if not available), if its apparent magnitude were equal to the limiting magnitude of the survey (Ilim = 22.5) given by log(Mlim) = log(Mbest) + 0.4(Rapp − Rlim). 
+	* In this expression, log(Mbest) and Rapp are taken from the survey catalogs. I assume the magnitude limit of the R band for the 3 surveys given in Zou+22. 
+	* The result is a distribution of limiting stellar masses, Mlim, that reflects the distribution of stellar M/L ratios at each redshift in our sample.
+	
+2. To derive a representative limit for the sample, find the 20% faintest galaxies (by apparent R band mag) and find the corresponding M_{lim} for those galaxies computed in (1). 
+	* This choice takes into account the colourluminosity relation and therefore includes only galaxies with a typical M/L close to the magnitude limit. By doing this, we avoid the artificial use of a too stringent limit related to the brightest and reddest (with the highest M/L) galaxies, which do not significantly contribute close to the magnitude limit of the survey
+
+3. We then define Mmin(z) as the upper envelope of the Mlim distribution below which lie 95% of the Mlim values at each redshift. This Mmin corresponds to a 95% completeness limit to the M/L ratio at each redshift observable by the survey, and is taken to be the completeness limit of the GSMF.
+
+
+* The results of applying the above are presented here: 
+
+|HSCSSPDR3|DESDR2|DESIDR9|
+|---|---|---|
+|[[images/250924/MLIM_RESULTS_hscpdr3_wide_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desdr2_galaxy_cspcat.png]]|[[images/250924/MLIM_RESULTS_desidr9_galaxy_cspcat.png]]|
+
+* I'd probably get the most value by further trimming away the full catalog to some higher quality sources? Not exactly sure how I might make this more in line with some of the curves presented [here](https://ui.adsabs.harvard.edu/abs/2007ApJS..172...70L/abstract) for example. 
+
+---
+
