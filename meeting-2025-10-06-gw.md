@@ -147,7 +147,16 @@
 	* Combined W1 luminosity with W1-W2 colors allow for stellar mass estimation
 	* Quoted accuracies are ~25% for galaxies >1e9 Msun, and this process seems to be more or less the standard for converting from WISE photometry to stellar masses
 	* They then extend this to infer T types and thus bulge masses, leading to their final Mbh sample 
+	
+* I've taken the DESI DR9 (Zou+22) sample and tried my best to cross match the masses (though the cross matching takes a very long time, so only have a bit of progress so far!). Here's what these results look like:
+	* Once again doing the matching simply based on coordinates with a 0.3 arcsec matching radius. 
+	* Note I've done NO additional cuts on the data for quality, so this is likely a "worst case" agreement. 
+	* It seems like there's a standard deviation of ~0.25 dex in the recovered mass. This is quite consistent with what we're seeing between Siudek and Zou (see above).
+	
 
+|Zou vs. WISE2MBH Full Sample|Zou vs. WISE2MBH (mincnt=10)|
+|---|---|
+|[[images/251006/zou_vs_wise2mbh_full.png]]|[[images/251006/zou_vs_wise2mbh_min10.png]]|
 
 ## Comparison with Leja
 
