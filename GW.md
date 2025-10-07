@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
 
+- [[meeting 2025 10 06 gw]]: A more careful cross checking 
 - [[meeting 2025 09 24 gw]]: First attempts at GSMF along with completeness calculations 
 - [[meeting 2025 09 23 gw]]: Downloading data and some preliminary diagnostics plots
