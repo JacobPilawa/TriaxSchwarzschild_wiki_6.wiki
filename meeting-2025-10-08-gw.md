@@ -172,3 +172,19 @@
 | 113 | NGC 7626   | 350.177  |  8.217  |  54   | 8.03 | 0.197 | -25.65 |           0.257584  |       77.3677    | Galaxy                 |         11.7485 |          10.5757 |        10.2167  |   0.011371   |    0.0930186  |       0.0373927  |
 | 114 | NGC 7681   | 352.229  | 17.3096 |  96.8 | 9.22 | 0.149 | -25.72 |           1.06657   |       52.5963    | Galaxy                 |         11.7828 |          11.1777 |        10.8925  |   0.022939   |    0.348449   |       0.0480381  |
 
+
+
+### Additional Diagnostics/Exploratory Checking
+
+* I went down a bit of a rabbit hole trying to assess the DEIS vs. Siudek results, trying to be a bit more quantitative with the comparison here. As a quick reminder, I had implemented a number of cuts on the merged Zou/Siudek combined catalogs based on their paper quality flags. The result was a set of masses and redshifts that looked like this (with some helpful information in the titles):
+
+
+|Zou vs. Siudek, Cleaned Sample|
+|---|
+|[[images/251013/cleaned_sample.png]]|
+
+* I then took this clean sample and plotted out the difference in masses vs. differences in redshifts to see if there is any meaningful correlation here (with the idea being that higher differences in one should map to higher differences in the other). The results are these plots (identical, but right side is zoomed in):
+
+|Zou vs. Siudek, Cleaned Sample, Delta Z vs. Delta M|
+|---|
+|[[images/251013/cleaned_sample_differences.png]]|
