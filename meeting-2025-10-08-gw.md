@@ -7,11 +7,11 @@
 
 ### Comparing with MASSIVE Galaxies
 
-* Here are two plots showing a 1-to-1 comparison of their stellar masses, as well as histograms of the differences between stellar mass esimates for the Zou and WISE2MBH catalogs. 
+* Here are three plots showing a 1-to-1 comparison of their stellar masses, as well as histograms of the differences between stellar mass esimates for the Zou/WISE2MBH/MASSIVE catalogs. 
 
 |MASSIVE vs. Zou/WISE2MBH Stellar Masses|
 |---|
-|[[images/251008/mass_comparison_with_hist.png]]|
+|[[images/251008/mass_comparison_3x2.png]]|
 
 * There were three galaxies present in all 3 of WISE2MBH, Zou, and Siudek.
 	* NGC 4816
