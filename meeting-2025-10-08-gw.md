@@ -190,3 +190,11 @@
 |[[images/251013/cleaned_sample_differences.png]]|
 
 
+* I also have further cross-matched the VAC with the WISE catalog as best I can, so here's an update comparison of the Zou data vs. WISE, as well as Siudek vs. WISE:
+
+|WISE2MBH Comparisons with Zou and Siudek|
+|---|
+|[[images/251013/more_wise_comparions.png]]|
+
+
+
