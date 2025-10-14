@@ -225,6 +225,6 @@
 
 |STD vs. Redshift Slice|
 |---|
-||
+|[[images/251014/dispersion_vs_redshift.png]]|
 
 
