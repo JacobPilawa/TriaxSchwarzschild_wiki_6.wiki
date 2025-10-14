@@ -214,4 +214,17 @@
 |[[images/251013/more_wise_comparions.png]]|
 
 
+#### Zou vs. Siudek as a function of redshift.
+
+* We also wanted to quantify the agreement as a function of redshift, so I've extracted the 3-sigma-clipped standard deviation as a function of redshfit:
+
+| z = 0.0 - 0.1 | z = 0.1 - 0.2 | z = 0.2 - 0.3 | z = 0.3 - 0.4 | z = 0.4 - 0.5 | z = 0.5 - 0.6 | z = 0.6 - 0.7 | z = 0.7 - 0.8 | z = 0.8 - 0.9 | z = 0.9 - 1.0 |
+|---|---|---|---|---|---|---|---|---|---|
+| ![[images/251013/251014_CLEAN_logM_z0.0_0.1.png]] | ![[images/251013/251014_CLEAN_logM_z0.1_0.2.png]] | ![[images/251013/251014_CLEAN_logM_z0.2_0.3.png]] | ![[images/251013/251014_CLEAN_logM_z0.3_0.4.png]] | ![[images/251013/251014_CLEAN_logM_z0.4_0.5.png]] | ![[images/251013/251014_CLEAN_logM_z0.5_0.6.png]] | ![[images/251013/251014_CLEAN_logM_z0.6_0.7.png]] | ![[images/251013/251014_CLEAN_logM_z0.7_0.8.png]] | ![[images/251013/251014_CLEAN_logM_z0.8_0.9.png]] | ![[images/251013/251014_CLEAN_logM_z0.9_1.0.png]] |
+
+
+|STD vs. Redshift Slice|
+|---|
+||
+
 
