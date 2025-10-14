@@ -4,6 +4,23 @@
 	* Note that the "MASSIVE" stellar masses I'm using are from the forumla in Emily's "Big Galaxies" paper (converting absolute K-band into stellar masses).
 * The punchline is that there's quite a large difference between the stellar masses coming from WISE2MBH/Zou vs. the K-band esimates using Emily's formula. More specifically I'm finding a mean difference of ~0.65 dex between MASSIVE and WISE2MBH, and ~1.1 dex offset comparing Zou to MASSIVE. In both cases the MASSIVE estimates are significantly higher than either WISE2MBH or Zou+22.
 	* Only 3 of the MASSIVE galaxies made it in the Siudek value-added catalog, and showed below-average levels of disagreement, but were still quite offset from the MASSIVE stellar mass estimates. 
+	
+
+<details> <summary> Juggling all of the details for each catalog has gotten a bit overwhelming, so here are some notes on the different catalogs we've been looking at: </summary> 
+
+* Zou DESI
+	* 320,060,206 sources
+	* Claims very similar standard deviations (~0.23) and outlier rates (~2%) to what I'm finding when comparing their results to both COSMOS and Chang (SDSS control sample that WISE2MBH also checks)
+	* 
+* Siudek
+	* 1,337,250 sources
+	* About ~60% of these sources are successfully matched with the full Zou DESI catalog
+* WISE2MBH
+	* 2,010,718 sources coming from the ETHER sampel (ngEHT targets)
+	* Derives stellar masses essentially from WISE W1 luminosity + W2-W3 colors (correlation with M/L)
+	* Claims agreement at the ~0.2 dex level with control samples from SDSS
+
+</details>
 
 ### Comparing with MASSIVE Galaxies
 
