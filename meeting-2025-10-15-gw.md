@@ -16,6 +16,8 @@
 
 * I started by going through the list of MASSIVE galaxies from Table 1 of MASSIVE 1, and plotting their locations on the sky, as well as all objects form the Zou and WISE2MBH catalogs which are within 0.1 degree of the MASSIVE galaxy locations:
 
+<details> <summary> Here's a very large table containing plots of all sources within 0.1 degree of each MASSIVE galaxy </summary> 
+
 | A | B | C | D | E | F | G | H | I | J | K |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [[images/251015/NGC_0057.png]] | [[images/251015/NGC_0080.png]] | [[images/251015/NGC_0128.png]] | [[images/251015/NGC_0227.png]] | [[images/251015/NGC_0315.png]] | [[images/251015/NGC_0383.png]] | [[images/251015/NGC_0393.png]] | [[images/251015/NGC_0410.png]] | [[images/251015/NGC_0467.png]] | [[images/251015/PGC_004829.png]] | [[images/251015/NGC_0499.png]] |
@@ -30,6 +32,7 @@
 | [[images/251015/NGC_6442.png]] | [[images/251015/NGC_6482.png]] | [[images/251015/NGC_6575.png]] | [[images/251015/NGC_7052.png]] | [[images/251015/NGC_7242.png]] | [[images/251015/NGC_7265.png]] | [[images/251015/NGC_7274.png]] | [[images/251015/NGC_7386.png]] | [[images/251015/NGC_7426.png]] | [[images/251015/NGC_7436.png]] | [[images/251015/NGC_7550.png]] |
 | [[images/251015/NGC_7556.png]] | [[images/251015/NGC_7618.png]] | [[images/251015/NGC_7619.png]] | [[images/251015/NGC_7626.png]] | [[images/251015/NGC_7681.png]] |  |  |  |  |  |  |
 
+</details>
 
 * And here's a table of the galaxy names, as well as whether or not they have a match in a given catalog:
 	* The punchline is that 6 out of 115 are missing from WISE, and 58 out of 115 are missing from the Zou catalog. 
