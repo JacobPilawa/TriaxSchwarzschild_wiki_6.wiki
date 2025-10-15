@@ -9,9 +9,9 @@
 
 * First, here are two plots showing the sky locations of the different surveys vs. the MASSIVE galaxy targets:
 
-|Without Names|With Names|With Names+WISE2MBH Sources|
-|---|---|---|
-|[[images/251015/zou_figure_1_with_massive_no_names.png]]|[[images/251015/zou_figure_1_with_massive_with_names.png]]|[[images/251015/zou_figure_1_with_massive_AND_WISE.png]]|
+|Without Names|With Names+WISE2MBH Sources|
+|---|---|
+|[[images/251015/zou_figure_1_with_massive_no_names.png]]|[[images/251015/zou_figure_1_with_massive_AND_WISE.png]]|
 
 
 * I started by going through the list of MASSIVE galaxies from Table 1 of MASSIVE 1, and plotting their locations on the sky, as well as all objects form the Zou and WISE2MBH catalogs which are within 0.1 degree of the MASSIVE galaxy locations:
@@ -166,8 +166,6 @@
 |Photoz Comparison|Delta M* vs. Delta z|
 |---|---|
 |[[images/251015/photoz_agreement.png]]|[[images/251015/deltaM_deltaZ.png]]|
-
-
 
 ##### Table of Results
 
