@@ -157,7 +157,7 @@
 
 |Confirmed Matches logMstar comparison|Confirmed Matches logMstar comparison (WITH NAMES)|
 |---|---|
-|[[images/WITH_HISTOGRAMS_STATS.png]]|[[images/251015/WITH_HISTOGRAMS_STATS_AND_NAMES.png]]|
+|[[images/251015/WITH_HISTOGRAMS_STATS.png]]|[[images/251015/WITH_HISTOGRAMS_STATS_AND_NAMES.png]]|
 
 
 <details> <summary> Table of Results for WISE Matches </summary> 
