@@ -161,6 +161,39 @@
 |[[images/251015/WITH_HISTOGRAMS_STATS.png]]|[[images/251015/WITH_HISTOGRAMS_STATS_AND_NAMES.png]]|
 
 
+* For the galaxies which appear in both Zou and WISE, we can look at the redshift and stellar mass agreement a bit closer:
+
+|Photoz Comparison|Delta M* vs. Delta z|
+|---|---|
+|[[images/251015/photoz_agreement.png]]|[[images/251015/deltaM_deltaZ.png]]|
+
+
+
+##### Table of Results
+
+* Column Descriptions:
+	* Name
+	* RA: Right Ascension of the galaxy in degrees [TAKEN FROM MASSIVE I]
+	* Dec: Declination of the galaxy in degrees [TAKEN FROM MASSIVE I]
+	* D: Distance to the galaxy [TAKEN FROM MASSIVE I]
+	* K: Apparent K-band magnitude of the galaxy. [TAKEN FROM MASSIVE I]
+	* A_V: Extinction [TAKEN FROM MASSIVE I]
+	* M_K: Absolute K-band magnitude of the galaxy. [TAKEN FROM MASSIVE I]
+	* Separation_arcsec: Angular separation (in arcseconds) between MASSIVE coordinates and (matched) WISE2MBH coordinates
+		* 
+	* Zou_sep_arcsec: Angular separation (in arcseconds) to the corresponding match in the Zou+ catalog.
+		* This is largely irrelevant for this calculation but can help identify false matches. This separation is the separation between the Zou+22 coordinates and the Siudek+24 coordinates, which I had to compute in order to match specz values (again, which I'm not using here)
+	* WISE2MBH_OBJECT_TYPE: Classification of the object in the WISE2MBH catalog (e.g., Galaxy, Star).
+		* Can help double check my matching process.
+	* MASSIVE_Mstar: Stellar mass estimate from the MASSIVE survey.
+		* Computed from "Big Galaxies" paper formula
+	* WISE2MBH_LOGSM: Stellar mass derived from WISE2MBH data.
+	* Zou_MASS_BEST: Best-estimate stellar mass from the Zou+ catalog.
+	* WISE2MBH_Z: Redshift of the galaxy from the WISE2MBH catalog.
+	* Zou_photo_z: Photometric redshift from the Zou+ catalog.
+	* Zou_photo_zerr: Uncertainty associated with the photometric redshift from the Zou+ catalog.
+
+
 <details> <summary> Table of Results for WISE Matches </summary> 
 
 |     | Name       |       RA |     Dec |     D |    K |   A_V |    M_K |   Separation_arcsec |   Zou_sep_arcsec | WISE2MBH_OBJECT_TYPE   |   MASSIVE_Mstar |   WISE2MBH_LOGSM |   Zou_MASS_BEST |   WISE2MBH_Z |   Zou_photo_z |   Zou_photo_zerr |
