@@ -1,6 +1,7 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2025 10 15 gw]]: Improved/Robust Matching Completed; Accurate M* from MASSIVE vs. WISE vs. Zou
 - [[meeting 2025 10 08 gw]]: MASSIVE Galaxy Mstar vs. Zou/Siudek/WISE2MBH
-- [[meeting 2025 10 06 gw]]: A more careful cross checking 
+- [[meeting 2025 10 06 gw]]: A more careful cross checking of catalogs
 - [[meeting 2025 09 24 gw]]: First attempts at GSMF along with completeness calculations 
 - [[meeting 2025 09 23 gw]]: Downloading data and some preliminary diagnostics plots
