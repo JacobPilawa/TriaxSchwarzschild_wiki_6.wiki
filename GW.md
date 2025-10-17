@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2025 10 16 gw]]: Detrending MASSIVE vs. Zou and WISE
 - [[meeting 2025 10 15 gw]]: Improved/Robust Matching Completed; Accurate M* from MASSIVE vs. WISE vs. Zou
 - [[meeting 2025 10 08 gw]]: MASSIVE Galaxy Mstar vs. Zou/Siudek/WISE2MBH
 - [[meeting 2025 10 06 gw]]: A more careful cross checking of catalogs
