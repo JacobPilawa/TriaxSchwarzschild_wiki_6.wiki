@@ -5,7 +5,8 @@
 
 #### Delta M vs. Delta Z for MASSIVE
 
-* To start, we wanted to check out the Delta M and Delta z agreement comparing WISE and Zou to MASSIVE (and 2MRS redshfits). I wasn't able to find a table of pre-compiled redshifts for the MASSIVE galaxies, so I requeries Huchra's 2MRS data to obtain the redshifts (more specifically I obtained their "cz" column which I divde by 299,792,458 to get the redshift. The results are thus:
+* To start, we wanted to check out the Delta M and Delta z agreement comparing WISE and Zou to MASSIVE (and 2MRS redshfits). I wasn't able to find a table of pre-compiled redshifts for the MASSIVE galaxies, so I requeries Huchra's 2MRS data to obtain the redshifts (more specifically I obtained their "cz" column which I divde by 299792.458 to get the redshift. The results are thus:
+	* Note that there's a chance that the 2 most discrepant WISE z's are simply incorrect objects. A few of galaxies in 2MRS were not immediately obvious, but for sake of getting the data, I just picked what looked to be the closest match.
 
 
 |MASSIVE vs. WISE|MASSIVE vs. Zou|
