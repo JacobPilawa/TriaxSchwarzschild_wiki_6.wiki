@@ -459,6 +459,7 @@
 |MASSIVE vs. WISE|MASSIVE vs. Zou|
 |---|---|
 |[[images/251015/deltaM_deltaZ_WISE_MINUS_MASSIVE.png]]|[[images/251015/deltaM_deltaZ_ZOU_MINUS_MASSIVE.png]]|
+|[[images/251015/photoz_agreement_WISE_2MRS.png]]|[[images/251015/photoz_agreement_ZOU_2MRS.png]]|
 
 
 
