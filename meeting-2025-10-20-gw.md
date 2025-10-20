@@ -1,8 +1,22 @@
 ## Context
 
 * Toward the end of last week, we had finalized the matching between MASSIVE and Zou/WISE, and we wanted to explore the stellar masses a bit more. Specifically, we had a "de-trended" comparison in the previous bullet that we'll build off of, and we'll also try to compute stellar masses from W1 and W2 photometry following some of the references in the GW catalog proposal.
+* Takeaways:
+	* I can reproduce the DESI/WISE2MBH masses to within reasonable accuracy trying to implement my own M* calculations from the Cluver14 and Jarret+13 papers (crudely). Trying to use the updated Jarrett+23 method leads to quite a large M* disagreement due to the M/L treament being different in J23 compared to C14 and J13. 
+	* I can try to refine the details and make this more accurate, but since we're ultimatley going to be using the full WISE2MBH or DESI M* catalogs, it's probably good to call it here and go back to "correcting" either of those catalogs.
+	
 
-## Diagnostics
+
+## Quick Offset Question
+
+* One very quick detail -- last time, I had fit a line to the stellar masses to "correct" them; we had wanted to try a fixed offset approach rather than a linear fit to the data, so I've done that here:
+	* The long-story-short is that there's a ~0.5 dex offset that we can apply that roughly brings everything into agreement! 
+
+|Fixed Offset Question|
+|---|
+|[[images/251020/fixed_offset.png]]|
+
+## Mass Estimator Diagnostics
 
 * I started by getting the photometry from the DESI DR9 catalog for the massive galaxies. Here are some histograms of the observed magnitudes:
 
