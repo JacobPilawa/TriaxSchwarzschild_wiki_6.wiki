@@ -18,6 +18,30 @@
 	* One question we had -- what does WISE2BH use for the estimators? It seems like it's roughly a combination of a few parts of the methods below, outlined in WISE2BH's Section 7.
 	* It seems like their final M* estimates use the relation from C14 (full sample), but they obtain the k-corrections for both W1 and the W2-W2 colors from Jarret+23 (an updated paper with updated coefficients). 
 	* They also clip W1-W2 colors to be [-0.2, 0.6] corresponding to high and low M/L values. 
+	
+* A very short summary of the methods:
+	* All methods essentially get M* from (M/L) * L = M.
+	* Jarrett+13:
+		* No k-correction mentioned; derived from 17 galaxies
+		* log(M/L) = -0.246 - 2.1*(W1 - W2)
+	* Cluver+14:
+		* Gets k-correction via template fitting
+		* log(M/L) = -0.030 - 1.96*(W1 - W2) [FULL SAMPLE]
+		* log(M/L) = -0.170 - 2.54*(W1 - W2) [low-z SOURCES]
+	* Jarrett+23:
+		* Gives k-correction approximations that they use
+		* IMPORTANT: W1-W2 (rest frame) colors get clipped to be within [-0.2, 0.4] which is a problem for MASSIVE
+		* log(M/L) = -0.376 - 1.053*(W1-W2)
+	* WISE2MBH
+		* Uses K-corrections from J23
+		* Uses stellar mass estimator from C14
+		* Clips colors to be in the range (-0.2, 0.6)
+		
+	* I have a plot near the bottom of this page showing these different relations.
+
+
+<details> <summary> Expand for some more detailed explanations of the various methods: </summary> 
+
 
 #### Jarrett+13
 * Ref. 56 in the GW catalog proposal.
@@ -96,6 +120,9 @@ log(M/L) = A_0 + A_1 C12
 ```
 
 * where A_0 = -0.376 and A_1 = -1.053, and C12 = W1-W2. Note that they also clip the colors to be in [-0.2, 0.4]. This impacts nearly all of the MASSIVE galaxies which have W1-W2<-0.2 for basically all galaxies. Also note that I'm ignoring k-corrections here (though they give a prescritpion for such). I just suspect that the k-corrections are small for the MASSIVE galaxies since they're all at such low z. 
+
+
+</details>
 
 
 #### Plots of Comparisons
