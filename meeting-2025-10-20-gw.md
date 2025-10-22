@@ -183,9 +183,10 @@ log(M) = log(L) + log(M/L)
 2. **Correct W1 Flux to the Rest Frame**  
    - Determine the scale factor relevant to your source redshift from the k-correction figure or apply the exponential law relation (Eq. A1, Table 2). This is typically ~0.95 for our galaxies. 
    - Scale the observed flux to obtain the rest-frame flux:  
-     $$
+   
+```math
      f_{\rm W1}[{\rm rest}] = \frac{f_{\rm W1}[{\rm obs}]}{f_0} \times f_{\rm W1}[{\rm obs}]
-     $$
+```
 
 3. **Compute the W1 In-Band Luminosity ($L_{\rm W1}$)**  
    - Convert the rest-frame flux to **absolute magnitude** using the distance modulus (from redshift → luminosity distance).  
@@ -195,18 +196,18 @@ log(M) = log(L) + log(M/L)
    - If you have a W2 detection and the resulting W1–W2 color uncertainty is **< 0.2 mag**, apply a k-correction:  
      - Use the k-correction figure or the polynomial in Eq. A2 / Table 2.  
    - Compute the rest-frame color:  
-     $$
+```math
      [W1-W2]_{\rm rest} = [W1-W2]_{\rm obs} - \delta[W1-W2]
-     $$  
+```  
    - Note: The polynomial coefficients vary across two redshift ranges (see Table 2).
 
 5. **Estimate Stellar Mass**  
    - **Basic method:** Use $L_{\rm W1}$ with Eq. 2.  
    - **Preferred method:** If you have a reliable W1–W2 color, use Eq. 3 (or a weighted combination of Eq. 2 and 3) to better constrain the mass-to-light ratio.  
    - Stellar mass is then computed as:  
-     $$
+```math
      M_\star = L_{\rm W1} \times \Upsilon_{\rm W1}
-     $$
+````
 	 
 * The result is this plot, which is showing my attempt at replicating the WISE2MBH masses vs. the reported masses from the catalog. There's an approximately ~0.25 dex offset, as well as some scatter. Note that the WISE2MBH paper does sampling account for uncertainties, but that doesn't really explain my offset I don't think:
 
