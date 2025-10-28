@@ -6,8 +6,13 @@
 
 
 * A note on the WISE2MBH Sample:
-
-
+	* In the last meeting, we had some discussion on what went into creating the WISE2MBH sample of black hole estimates, and I want to outline that briefly here. The two most relevant papers are the [ETHER description paper](https://www.mdpi.com/2075-4434/11/1/15) and [WISE2MBH](https://arxiv.org/abs/2405.18336).
+	
+* In short, the sample of MBHs was determined by:
+	* First compiling a list of ~3.8 million extragalactic sources from HyperLeda/the Million Quasar Catalog/Veron-Cetty AGN catalog/2M++ redshift survey/ROMA BZCat Blazar catalog/2MRS sample/and the ~1 million galaxies from Chang+15
+	* Roughly ~1.7 million of those have existing Mbh measurements or estimates
+	* For the galaxies which do not have an existing measurement, WISE2MBH goes to the AllWISE catalog and cross-matches their soures (with 3'' radius), and they find roughly ~95% of matches in allWISE, leaving roughly ~2 million sources for which they use their algorithm to determine the Mbh mass estimates
+	
 ## Diagnostics
 
 * I've been struggling to reproduce the magnitudes that are listed in Zou+22 (and reported in the DESI DR9 data) from either the UNWISE or the ALLWISE data. For reference, last time we met, I had been computing my own M* from the W1 and W2 channels reported in Zou+22. These (allegedly) came from DESI DR9, which Zou+19/Zou+22 come from unWISE, but there's also some vague statements in these works about using the "ALLWISE" data, so I queried both databases for a comparison of the magntiudes.
