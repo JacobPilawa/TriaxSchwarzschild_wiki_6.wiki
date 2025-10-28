@@ -268,7 +268,20 @@
 
 #### Some last minute findings....
 
-* Just before the meeting, I realized that there's a chance the DESI vs. WISE catalogs are quoting things in different magnitude systems (e.g., AB vs. VEGA magntiudes), and this seems to explain some of the variation in the mass estimates we were seeing last time.
+* Just before the meeting, I realized that there's a chance the DESI vs. WISE catalogs are quoting things in different magnitude systems (e.g., AB vs. VEGA magntiudes), and this seems to explain some of the variation in the mass estimates we were seeing last time. There might be some bugs here still, but if I swap out the Zou W1 and W2 magntiudes and convert them to Vega (instead of AB magnitudes), the agreement we were seeing last time now looks like:
+
+	
+|Case|Plot|
+|---|---|
+|Comparing w Emily's Masses|[[images/251020/massive_comparison_VEGA_MAGS.png]]|
+|Comparing with Zou+22|[[images/251020/desi_comparison_VEGA_MAGS.png]]|
+|Comparing with WISE2MBH|[[images/251020/wise2mbh_comparison_VEGA_MAGS.png]]|
+
+
+
+
+
+
 * This seems to explain away at least *some* of the strangeness (namely in the W1-W2 color space)? At least the colors are much better for the MASSIVE galaxies, and the distribution now looks something like:
 
 |Updated Colors|
