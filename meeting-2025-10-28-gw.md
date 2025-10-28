@@ -266,6 +266,13 @@
 |---|---|
 |[[images/251028/raw_ws.png]]|[[images/251028/corrrected.png]]|
 
+#### Some last minute findings....
 
+* Just before the meeting, I realized that there's a chance the DESI vs. WISE catalogs are quoting things in different magnitude systems (e.g., AB vs. VEGA magntiudes), and this seems to explain some of the variation in the mass estimates we were seeing last time.
+* This seems to explain away at least *some* of the strangeness (namely in the W1-W2 color space)? At least the colors are much better for the MASSIVE galaxies, and the distribution now looks something like:
+
+|Updated Colors|
+|---|
+|[[images/251028/color_test.png]]|
 
 
