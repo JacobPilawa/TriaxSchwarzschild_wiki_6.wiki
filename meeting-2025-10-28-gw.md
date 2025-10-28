@@ -13,6 +13,12 @@
 	* Roughly ~1.7 million of those have existing Mbh measurements or estimates
 	* For the galaxies which do not have an existing measurement, WISE2MBH goes to the AllWISE catalog and cross-matches their soures (with 3'' radius), and they find roughly ~95% of matches in allWISE, leaving roughly ~2 million sources for which they use their algorithm to determine the Mbh mass estimates
 	
+* Some important things so that I don't forget:
+	* I don't have full agreement yet, but I think I understand some of the differences between WISE2MBH vs. Zou; I need to be extra careful about which magnitude system they're adopting.
+	* I also need to be careful about which WISE catalog they use; WISE2MBH appears to use AllWISE (and WXSC when available), whereas Zou appears to use unWISE throughout.
+		* unWISE assumes everything is a point source; in particular for the MASSIVE galaxies, this is likely significantly biasing magntiudes for our galaxies since they are so large [as noted here](https://arxiv.org/pdf/1901.03337).
+	
+	
 ## Diagnostics
 
 * I've been struggling to reproduce the magnitudes that are listed in Zou+22 (and reported in the DESI DR9 data) from either the UNWISE or the ALLWISE data. For reference, last time we met, I had been computing my own M* from the W1 and W2 channels reported in Zou+22. These (allegedly) came from DESI DR9, which Zou+19/Zou+22 come from unWISE, but there's also some vague statements in these works about using the "ALLWISE" data, so I queried both databases for a comparison of the magntiudes.
