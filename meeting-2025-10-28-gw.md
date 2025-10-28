@@ -284,9 +284,9 @@
 	
 |Case|Plot|
 |---|---|
-|Comparing w Emily's Masses|[[images/251020/massive_comparison_VEGA_MAGS.png]]|
-|Comparing with Zou+22|[[images/251020/desi_comparison_VEGA_MAGS.png]]|
-|Comparing with WISE2MBH|[[images/251020/wise2mbh_comparison_VEGA_MAGS.png]]|
+|Comparing w Emily's Masses|[[images/251028/massive_comparison_VEGA_MAGS.png]]|
+|Comparing with Zou+22|[[images/251028/desi_comparison_VEGA_MAGS.png]]|
+|Comparing with WISE2MBH|[[images/251028/wise2mbh_comparison_VEGA_MAGS.png]]|
 
 
 
