@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2025 10 28 gw]]: Trying to track down raw W1 and W2 magntiudes; extinction correction
 - [[meeting 2025 10 20 gw]]: Calculating my own masses from W1 and W2 WISE Channels + M/L relation information
 - [[meeting 2025 10 16 gw]]: Detrending MASSIVE vs. Zou and WISE
 - [[meeting 2025 10 15 gw]]: Improved/Robust Matching Completed; Accurate M* from MASSIVE vs. WISE vs. Zou
