@@ -168,3 +168,41 @@ L(band)/L_\odot = 10^{-0.4(M(band) - M_\odot(band))}
 
 ---
 
+
+
+### Cross Checking Some Masses
+
+
+##### WISE2MBH
+
+* My plan going forward was to cross match the WISExSUPERCOSMOS results from above with some of the other catalogs we've been playing with to compare the mass estimates. Crossmatching with WISE2MBH was very straightforward, so I started there. I very quickly cross matched sources here (managed to find ~1.1 million sources in common across the two catalogs), and quickly compared their redshifts and stellar masses:
+
+|Redshift|
+|---|
+|[[images/251103/wise2mbh_z_comparison.png]]|
+
+* And a comparison of the various stellar mass estimates vs. the WISE2MBH masses:
+	* In general, there seems to be a pretty nice level of agreement in particular for intermediate masses, across the different estimates, in particular with the full jarrett+23 calculation.
+
+|Plot|
+|---|
+|[[images/251103/one_to_one_wise2mbh.png]]|
+|[[images/251103/differences_wise2mbh.png]]|
+
+
+##### Siudek
+
+* This matching needs to be improved a bit (I think I have some mismatches currently), but I think I've found roughly ~150,000 galaxies that are in both the Siudek VAC and the WISExSUPERCOSMOS catalogs.
+
+|Redshift|
+|---|
+|[[images/251103/siudek_wsc_z.png]]|
+
+* And the mass comparisons:
+
+|Plot|
+|---|
+|[[images/251103/one_to_one_siudek.png]]|
+|[[images/251103/siudek_difference_with_bins.png]]|
+
+---
