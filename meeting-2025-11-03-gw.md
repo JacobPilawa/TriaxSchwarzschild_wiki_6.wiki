@@ -148,6 +148,7 @@ L(band)/L_\odot = 10^{-0.4(M(band) - M_\odot(band))}
 |Mass Distributions|
 |---|
 |[[images/251103/mass_distribtuions_vs_redshift.png]]|
+|[[images/251103/mass_cumulative_above_vs_redshift.png]]
 
 * We can also look at, for each source, how the mass estimates compare. Here are a few ways of seeing this:
 	* One-to-One: each dot here is a given source, with each panel being a different mass esimate vs. Cluver+14
