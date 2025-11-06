@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2025 11 04 gw]]: unWISE and AllWISE W1 and W2 magntiudes applied to MASSIVE galaxies
 - [[meeting 2025 11 03 gw]]: WISExSUPERCOSMOS Stellar Mass Calculation and Diagnostics
 - [[meeting 2025 10 28 gw]]: Trying to track down raw W1 and W2 magntiudes; extinction correction
 - [[meeting 2025 10 20 gw]]: Calculating my own masses from W1 and W2 WISE Channels + M/L relation information
