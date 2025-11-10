@@ -24,16 +24,51 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 
 ```math
 \log_{10} M_{\rm BH} \sim \mathcal{N}\Big(\mu = 1.05\left( \log_{10} (M_\star) - 11\right) + 8.46, \;\sigma = 0.34\Big)
-
 ```
 
+* There are a few things about the stellar mass calculation that I am planning to refine:
+	* This assumes that every galaxy has the same Mstar-->Mbh relationship (e.g., I am assuming bulge fraction = 1 for all galaxies). We can likely refine this with the B/R/W1/W2 photometry to get better bulge fractions.
+	* I have not done any k-corretions on the magnitudes nor the colors. These are likely small but not negligible for the W1 and W2 bands.
 
+* For the BHMF calculation, there are also a few things I am asserting/assuming:
+	* The fraction of sky area I'm assuming is 0.68*41,253 = 28,052 square degrees. This comes from Bilicki's final sky map, which says that 68% of the sky remains after their masking. I'm assuming that the volume is out to the maximum redshift object (which I've been cutting at z=0.45 based on their text just before Sect 4).
+	
+* With these caveats in mind, I tried a few different ways of calculating the BHMF, presented below:
+	* Simplest BHMF Calculation
+	* 1/Vmax Result
+	* 1/Vmax Result with Upper and Lower Magnitude Limits
+	
+#### Simplest BHMF Calculation Result
+
+* The most straightforward way to calculate the BHMF is to count up all the SMBHs in a given mass bin, and divide the counts in that bin by the survey volume:
+	* The bin width is 0.2 dex.
+	* The full survey volume is obtained from a sphere with radius ~1722 Mpc (comoving distance to z=0.45). The total volume is thus 2.1e10 Mpc^3, but only ~68% of the sky is accessible, so this is actually 1.45e10 Mpc^3.
+	* The mass function is thus:
+
+```math
+\Phi = \frac{\textx{counts}}{\text{(bin width)}\text{(survey volume)}}
+```
+
+* The result from this calculation (along with Eq. 3 from Emily's paper [though I think the parameters quoted are not correct]):
+	 * Given how crude of a method this is, I'm quite happy with the overall shape here. The low end is likely undercounted due to the lack of weighting by 1/Vmax (and therefore we're missing lots of faint sources)
+	 * Note that the WISExSUPERCOSMOS data throw out the brightest sources, so I'm not surprised to see disagreement at the massive end too (though I'm a bit surprised that it's overpredicted, but again we're doing a strange normalization here), so maybe not the worst result.
+
+|Simplest BHMF Calculation (z between 0.001 and 0.45)|Simplest BHMF Calculation (z between 0.001 and 0.1)|
+|---|---|
+|[[images/251110/simplest.png]]|[[images/251110/simplest_z0p1.png]]||
+
+
+#### 1/Vmax Result
+
+
+
+#### 1/Vmax Result with Upper and Lower Magntiude Limits
 
 
 
 ---
 
-## A NOTE ON THIS SECTION
+## A NOTE ON THE SECTION BELOW
 
 * This section is a copy of the work on from the bottom of [this page](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2025-11-04-gw). I wanted to include it here since we never got a chance to discuss the results here. 
 
