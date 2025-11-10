@@ -46,7 +46,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 	* The mass function is thus:
 
 ```math
-\Phi = \frac{\textx{counts}}{\text{(bin width)}\text{(survey volume)}}
+\Phi = \frac{\text{counts}}{\text{(bin width)}\text{(survey volume)}}
 ```
 
 * The result from this calculation (along with Eq. 3 from Emily's paper [though I think the parameters quoted are not correct]):
