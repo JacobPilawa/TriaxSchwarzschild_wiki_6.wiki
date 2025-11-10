@@ -71,7 +71,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 
 * Taking the redshifts > 0 and less than the cutoff. These redshifts are the photo-z's esimated by Bilicki from their neural network.
 
-##### 2. Stellar Mass Binning
+##### 2. BH Mass Binning
 
 * I then bin the SMBHs into log mass bins of width ΔlogM = 0.2 dex:
 
