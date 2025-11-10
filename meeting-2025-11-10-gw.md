@@ -117,7 +117,7 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 ```math
 \sigma_\Phi = \frac{1}{\Delta \log M} 
 \sqrt{ \sum_{i \in \text{bin}} \frac{1}{V_{\max,i}^2} }
-`
+```
 
 ##### Results
 
