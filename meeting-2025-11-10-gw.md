@@ -26,6 +26,10 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 \log_{10} M_{\rm BH} \sim \mathcal{N}\Big(\mu = 1.05\left( \log_{10} (M_\star) - 11\right) + 8.46, \;\sigma = 0.34\Big)
 ```
 
+
+
+##### Planned Refinements: 
+
 * There are a few things about the stellar mass calculation that I am planning to refine:
 	* This assumes that every galaxy has the same Mstar-->Mbh relationship (e.g., I am assuming bulge fraction = 1 for all galaxies). We can likely refine this with the B/R/W1/W2 photometry to get better bulge fractions.
 	* I have not done any k-corretions on the magnitudes nor the colors. These are likely small but not negligible for the W1 and W2 bands.
@@ -33,11 +37,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 * For the BHMF calculation, there are also a few things I am asserting/assuming:
 	* The fraction of sky area I'm assuming is 0.68*41,253 = 28,052 square degrees. This comes from Bilicki's final sky map, which says that 68% of the sky remains after their masking. I'm assuming that the volume is out to the maximum redshift object (which I've been cutting at z=0.45 based on their text just before Sect 4).
 	
-* With these caveats in mind, I tried a few different ways of calculating the BHMF, presented below:
-	* Simplest BHMF Calculation
-	* 1/Vmax Result
-	* 1/Vmax Result with Upper and Lower Magnitude Limits
-	
+---
 ### Simplest BHMF Calculation Result
 
 * The most straightforward way to calculate the BHMF is to count up all the SMBHs in a given mass bin, and divide the counts in that bin by the survey volume:
@@ -58,6 +58,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 |[[images/251110/simplest.png]]|[[images/251110/simplest_z0p1.png]]||
 
 
+---
 ### 1/Vmax Result
 
 * We can be a bit better in our construction of the BHMF by using the 1/Vmax approach, as I had done with the GSMF a month or so ago. The idea there was, instead of each galaxy contributing 1 to its mass bin, we can weight each galaxy by 1/Vmax, where Vmax is the maximum volume within which we could detect this galaxy in our survey. There are a few parameters we need for this:
@@ -126,6 +127,7 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 |[[images/251110/1_over_vmax.png]]|[[images/251110/1_over_vmax_z0p1.png]]||
 
 
+---
 ### 1/Vmax Result with Upper and Lower Magntiude Limits
 
 * One of the interesting things about the WISExSUPERCOSMOS data is that Bilicki throws out the brightest sources as well (brighter than W1 = 13.8). I think that the fiducial 1/Vmax method wouldn't account for this, so I modified the 1/Vmax calculation to account for both the upper and lower magnitude limits (when computing Vmax for each galaxy). So instead of 1/Vmax, each galaxy would contribute 1/Vmax - 1/Vmin (defined by the magntiude upper and lower limits). This seems to be more correctly capturing the spirit of the WISExSUPERCOSMOS dataset.
@@ -137,6 +139,8 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 
 
 ---
+
+# Some other follow ups from last week
 
 ## A NOTE ON THE SECTION BELOW
 
