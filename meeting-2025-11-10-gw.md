@@ -4,8 +4,7 @@
 
 ## Black Hole Mass Function Calculation
 
-* We were feeling more comfortable with our stellar mass calculation from the AllWISE/unWISE W1 and W2 that we saw on the [previous page](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2025-11-04-gw). 
-* The AllWISE w1mpro and w2mpro are given in the WISExSUPERCOSMOS galaxy catalog, so I can apply our stellar mass estimation method to this data to obtain stellar mass estimates for the ~18 million galaxies.
+* We were feeling more comfortable with our stellar mass calculation from the AllWISE/unWISE W1 and W2 that we saw on the [previous page](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2025-11-04-gw). The AllWISE w1mpro and w2mpro are given in the WISExSUPERCOSMOS galaxy catalog, so I can apply our stellar mass estimation method to this data to obtain stellar mass estimates for the ~18 million galaxies.
 * To seed the galaxies with SMBH's, I assume that their stellar mass is given by the Cluver+14 relation:
 
 ```math
