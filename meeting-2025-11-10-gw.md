@@ -38,7 +38,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 	* 1/Vmax Result
 	* 1/Vmax Result with Upper and Lower Magnitude Limits
 	
-#### Simplest BHMF Calculation Result
+### Simplest BHMF Calculation Result
 
 * The most straightforward way to calculate the BHMF is to count up all the SMBHs in a given mass bin, and divide the counts in that bin by the survey volume:
 	* The bin width is 0.2 dex.
@@ -53,17 +53,87 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 	 * Given how crude of a method this is, I'm quite happy with the overall shape here. The low end is likely undercounted due to the lack of weighting by 1/Vmax (and therefore we're missing lots of faint sources)
 	 * Note that the WISExSUPERCOSMOS data throw out the brightest sources, so I'm not surprised to see disagreement at the massive end too (though I'm a bit surprised that it's overpredicted, but again we're doing a strange normalization here), so maybe not the worst result.
 
-|Simplest BHMF Calculation (z between 0.001 and 0.45)|Simplest BHMF Calculation (z between 0.001 and 0.1)|
+|Simplest BHMF Calculation (z between 0.001 and 0.45)|Simplest BHMF Calculation (only sources with z between 0.001 and 0.1)|
 |---|---|
 |[[images/251110/simplest.png]]|[[images/251110/simplest_z0p1.png]]||
 
 
-#### 1/Vmax Result
+### 1/Vmax Result
+
+* We can be a bit better in our construction of the BHMF by using the 1/Vmax approach, as I had done with the GSMF a month or so ago. The idea there was, instead of each galaxy contributing 1 to its mass bin, we can weight each galaxy by 1/Vmax, where Vmax is the maximum volume within which we could detect this galaxy in our survey. There are a few parameters we need for this:
+	* limiting W1 magnitude = 17.0 (taken from Bilicki, but I think this is sligtly fuzzy since I'm not sure exactly what type of limit this is).
+	* Still using 68% of the full (41,253 deg^2) sky for the sky fraction
+	
+* Here's the full calculation broken into steps:
+
+##### 1. Redshift Selection
+
+* Taking the redshifts > 0 and less than the cutoff. These redshifts are the photo-z's esimated by Bilicki from their neural network.
+
+##### 2. Stellar Mass Binning
+
+* I then bin the SMBHs into log mass bins of width ΔlogM = 0.2 dex:
+
+```math
+\Phi(\log M) \equiv \frac{N(\log M)}{V_\text{eff}\,\Delta \log M}
+```
+
+where 
+
+* N(log M) = number of black holes in that bin  
+* V_eff = effective comoving survey volume available to galaxies of with that black hole mass.
 
 
+##### 3. Vmax/Veff calculation
 
-#### 1/Vmax Result with Upper and Lower Magntiude Limits
+* For each galaxy, I calculate the maximum redshift at which it would still be detected given the W1-band depth of WISE. I calculate this via:
 
+```math
+D_{L,\max} = 10^{\frac{m_\text{lim} - M + 5}{5}}~\text{pc}
+```
+
+where mlim is the limiting W1-band magnitude of the survey and M is the absolute W1-band magnitude (calculated from the apparent W1 and the distance modulus [derived from the redshift])
+
+* I then invert D_L(z) to find the maximum redshift at which the galaxy is still detectable, assuming H0=70 and Om0=0.3, and compute the accessible comoving volume for this galaxy:
+
+```math
+V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\text{sky}
+```
+
+##### 4. Number Density Estimate
+
+* I can then estimate the number density via:
+
+
+```math
+\Phi(\log M) = \frac{1}{\Delta \log M} \sum_{i \in \text{bin}} \frac{1}{V_{\max,i}}
+```
+
+##### 5. Error Estimates
+
+* Uncertainties on each mass bin are computed as:
+
+
+```math
+\sigma_\Phi = \frac{1}{\Delta \log M} 
+\sqrt{ \sum_{i \in \text{bin}} \frac{1}{V_{\max,i}^2} }
+`
+
+##### Results
+
+|1/Vmax Result (z between 0.001 and 0.45)|1/Vmax Result (only sources with z between 0.001 and 0.1)|
+|---|---|
+|[[images/251110/1_over_vmax.png]]|[[images/251110/1_over_vmax_z0p1.png]]||
+
+
+### 1/Vmax Result with Upper and Lower Magntiude Limits
+
+* One of the interesting things about the WISExSUPERCOSMOS data is that Bilicki throws out the brightest sources as well (brighter than W1 = 13.8). I think that the fiducial 1/Vmax method wouldn't account for this, so I modified the 1/Vmax calculation to account for both the upper and lower magnitude limits (when computing Vmax for each galaxy). So instead of 1/Vmax, each galaxy would contribute 1/Vmax - 1/Vmin (defined by the magntiude upper and lower limits). This seems to be more correctly capturing the spirit of the WISExSUPERCOSMOS dataset.
+
+
+|1/Vmax with upper and lower limits Result (z between 0.001 and 0.45)|1/Vmax with upper and lower limits Result (only sources with z between 0.001 and 0.1)|
+|---|---|
+|[[images/251110/1_over_vmax_with_upper_and_lower.png]]|[[images/251110/1_over_vmax_with_upper_and_lower_z0p1.png]]||
 
 
 ---
