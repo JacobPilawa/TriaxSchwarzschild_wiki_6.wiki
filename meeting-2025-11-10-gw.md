@@ -55,7 +55,7 @@ M^{*}_{AllWISE} = L_{AllWISE} \times \Upsilon_{ALLWise}
 
 |Simplest BHMF Calculation (z between 0.001 and 0.45)|Simplest BHMF Calculation (only sources with z between 0.001 and 0.1)|
 |---|---|
-|[[images/251110/simplest.png]]|[[images/251110/simplest_z0p1.png]]||
+|[[images/251110/simplest_updated_emily_curve.png]]|[[images/251110/simplest_updated_emily_curve_z0p1.png]]||
 
 
 ---
@@ -124,7 +124,7 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 
 |1/Vmax Result (z between 0.001 and 0.45)|1/Vmax Result (only sources with z between 0.001 and 0.1)|
 |---|---|
-|[[images/251110/1_over_vmax.png]]|[[images/251110/1_over_vmax_z0p1.png]]||
+|[[images/251110/1_over_vmax_updated_emily_curve.png]]|[[images/251110/1_over_vmax_updated_emily_curve_z0p1.png]]||
 
 
 ---
@@ -135,7 +135,7 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 
 |1/Vmax with upper and lower limits Result (z between 0.001 and 0.45)|1/Vmax with upper and lower limits Result (only sources with z between 0.001 and 0.1)|
 |---|---|
-|[[images/251110/1_over_vmax_with_upper_and_lower.png]]|[[images/251110/1_over_vmax_with_upper_and_lower_z0p1.png]]||
+|[[images/251110/1_over_vmax_with_upper_and_lower_with_updated_emily_curve.png]]|[[images/251110/1_over_vmax_with_upper_and_lower_with_updated_emily_curve_z0p1.png]]||
 
 
 ---
