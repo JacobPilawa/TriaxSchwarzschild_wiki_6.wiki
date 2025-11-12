@@ -140,6 +140,41 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 
 ---
 
+## GSMF for the WISExSCOS Data
+
+* Chung-Pei had suggested I try to construct the GSMF from the Cluver+14-derived masses on the WISExSCOS data, so here's some related diagnostics. With the stellar masses from the Cluver+14 prescription, I computed the GSMF for all sources and for only those sources between z=0 and z=0.1. The results are here:
+
+
+|All Sources|z<0.1|
+|---|---|
+|[[images/251110/GSMF.png]]|[[images/251110/GSMF_z0p1.png]]|
+
+* We had found before that the masses I had been deriving were anywhere from ~0.65 to ~0.75 dex lower than Emily's estimates from the K-band absolute magnitude. One silly test I checked really quickly is the impact if we assume a ~0.70 dex offset in the masses. Adding this fix amount of mass to every galaxy, I get the following:
+	* Note that I'm including a case where I include a lower limit on the redshift too (rather than just >0). I suspect some objects have very small (and incorrect) redshifts, contaminating especailly the lower end of the relation.
+
+|All Sources|z<0.1|z in [0.001,0.1]|
+|---|---|---|
+|[[images/251110/OFFSET_GSMF.png]]|[[images/251110/OFFSET_GSMF_z0p1.png]]|[[images/251110/OFFSET_GSMF_z0p1_with_lower.png]]|
+
+
+---
+
+
+## Refined BHMF Calculation
+
+* As mentioned above, my first pass at the BHMF hadn't accounted for any of the k-corrections from Jarrett+23. The k-corrections I'm talking about are in Figure 9 of [Jarrett+23](https://iopscience.iop.org/article/10.3847/1538-4357/acb68f/pdf). It's roughly a ~10% correction for the W1 fluxes, and roughly ~0.1 mag correction for the W1-W2 colors. So not huge, but definitely not negligible.
+* I've repeated the 1/Vmax calculation with and without the k-corrections, and have a comparison here:
+	* Note that I'm taking sources within 0.001 to 0.1 for this plot.
+* Seems like the general effect is that the low mass end is not too appreciably affected; the high mass end gets bumped up a little bit, but not by multiple orders of magntiude.
+
+|k corrected vs. non-k corrected|
+|---|
+|[[images/251110/1_over_vmax_k_corr_comparison.png]]|
+
+
+
+---
+
 # Some other follow ups from last week
 
 ## A NOTE ON THE SECTION BELOW
