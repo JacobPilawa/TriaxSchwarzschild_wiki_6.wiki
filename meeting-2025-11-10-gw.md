@@ -149,6 +149,9 @@ V_\text{max} = \left[ V_c(z_\text{max}) - V_c(z_\text{min}) \right] \times f_\te
 |---|---|
 |[[images/251110/GSMF.png]]|[[images/251110/GSMF_z0p1.png]]|
 
+
+##### testing a stellar mass offset 
+
 * We had found before that the masses I had been deriving were anywhere from ~0.65 to ~0.75 dex lower than Emily's estimates from the K-band absolute magnitude. One silly test I checked really quickly is the impact if we assume a ~0.70 dex offset in the masses. Adding this fix amount of mass to every galaxy, I get the following:
 	* Note that I'm including a case where I include a lower limit on the redshift too (rather than just >0). I suspect some objects have very small (and incorrect) redshifts, contaminating especailly the lower end of the relation.
 
