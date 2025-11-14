@@ -1,12 +1,5 @@
 # Context
 
-
-
-- TEST CLIPPING COLORS WHICH IM CURRENTLY DOING!!!!!!!!!!!
-
-
-## 2MPZ Exploration
-
 * I've downloaded the [2MASS Photometric Redshift Survey](https://ui.adsabs.harvard.edu/abs/2014ApJS..210....9B/abstract) data:
 	* 934,175 galaxies with a median redshift of z=0.07; photo-z's are estimated from the ANN
 	* Contains the following information (also listed here: http://ssa.roe.ac.uk//www/ssa_browser.html)
@@ -16,6 +9,18 @@
 		* j/h/k band mags and errors
 		* w1/w2/b/r mags and errors
 		* zSpec (if it exists) and zPhoto (from ANNz)
+		
+* **Main Takeaways so far**
+	* There appears to be quite little overlap between the 2MPZ and WISExSCOS catalogs. At least so far, I've identified ~6000 overlapping galaxies between the two catalogs. They are preferentially at the bright end of WISExSCOS and the faint end of 2MPZ, which tracks with what the papers described (2MPZ targets brighter, nearby objects; WISExCOSMOS is for fainter, deeper galaxies).
+	* The 2MPZ catalog includes wise W1 & W2 AND the 2MASS J/H/K photometry, so there's a nice opportunity to compare the masses derived from Emily's estimator vs. Cluver+14's estimator for a large sample of galaxies. One complication is that Emily's K-band magntiudes are the k_m_ext (total, extinction corrrected magnitudes), whereas the J/H/K reported in the 2MPZ catalog are the "k_msig_k20fe" magntiudes (elliptical aperture at K=20mag/arcsec sq isophote), so they are slightly different (with Emily's likely being brighter in general). With that said, the Cluver+14 masses and Emily's masses are in VERY nice agreement. I expect that if I track down the k_m_ext magntiudes, the galaxies will be brighter --> more massive --> we'd get a similar ~0.6 dex offset between the mass estimates.
+	* GSMF/BHMF Takeaways:
+		* The GSMFs with the combined catalog are in much better agreement (especially the low redshift bins). I'm still underestimating the GSMF that Emily quotes in her paper, but I'm quite happy with the general shape.
+		* The low-redshift cutoff point only seems to affect the smallest galaxies in the GSMF, and has virtually no impact on the resulting BHMFs.
+		* The shapes of the BHFs are quite nice, too, but I'm still underestimating the BHMF from Emily's paper, too. 
+	* GSMF/BHMF with Mass Offset:
+		* If we assume that the total masses are ~0.7 dex larger that our Cluver+14 estimates, we are nearly at the point of reproducing the GSMF and BHMF! We need to probably do a mass dependent correction which might improve things further, but we're definitely trending in the right direction.
+
+## 2MPZ Exploration
 
 
 ### Broad Diagnostics
