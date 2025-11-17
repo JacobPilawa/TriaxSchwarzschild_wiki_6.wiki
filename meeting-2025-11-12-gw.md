@@ -116,6 +116,17 @@ M* = 11.92 - 0.49(M_K + 26)
 |GSMF w/ M* Offset|[[images/251114/GSMF_offset_zmin_0.0.png]]|[[images/251114/GSMF_offset_zmin_0.001.png]]|[[images/251114/GSMF_offset_zmin_0.002.png]]|.
 |BHMF w/ M* Offset|[[images/251114/BHMF_offset_zmin_0.0.png]]|[[images/251114/BHMF_offset_zmin_0.001.png]]|[[images/251114/BHMF_offset_zmin_0.002.png]]|.
 
+
+## Looking into K-band magntiude Differences
+
+* As noted above, the K-band magnitudes given in 2MPZ are the k_m_k20fe magntiudes (elliptical aperture at the 20mag/arcsec square isophote), which is distinctly different than the K-band magntiudes that are used in Emily's relation. She/the MASSIVE team have instead been using the total magntiude (k_m_ext). We saw that the effect seemed to be that we were missing some light in the plots above, and the effect is that we didn't see the same offset in masses as we saw for the MASSIVE galaxies.
+* To verify this, I downloaded the 2MASS extended source catalog and compared the k_m_ext and k_m_k20fe magntiudes for all sources. It does in fact seem like the k_m_ext are about ~0.2 mag brighter than the k_m_k20fe magntiudes. This in term is leading the underestimation of the masses we saw before.
+	* We might want to consider using the k_m_ext magntiudes for consistency with Emily, but just wanted to bring this up here. Here's a histogram of the differences:
+	
+|K-band magntiude differences|
+|---|
+|[[images/251114/k_differences.png]]|
+
 ---
 
 
