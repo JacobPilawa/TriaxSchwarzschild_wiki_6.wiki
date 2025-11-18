@@ -127,6 +127,52 @@ M* = 11.92 - 0.49(M_K + 26)
 |---|
 |[[images/251114/k_differences.png]]|
 
+
+#### Some follow-up questions from Chung-Pei
+
+* Hoping to address some of the questions Chung-Pei had this morning about the K-band magnitudes. As a quick reminder, here are the various datasets I'm playing around with:
+	* 2MASS XSC
+	* 2MPZ
+	* WISExSCOS
+	
+* I started by matching the WISE XSC with the 2MPZ catalog so we can compare the resulting k_m_ext vs. k_m_k20fe for the 2MPZ galaxies alone:
+
+|k_m_ext vs. k_m_k20fe for 2MPZ galaxies|
+|---|
+|[[images/251114/k_comparison.png]]|
+
+
+* I then found the galaxies which are in both 2MPZ and WISExSCOS. There are 5923 galaxies in common between the two catalogs.
+	* Note that both catalogs quote extinction corrected magntiudes, but the two catalogs use DIFFERENT EXTINCTION CORRECTIONS! So we shouldn't expect an exact replication of the magntiudes, but they're quite close. More specifically, here is what each catalog says about the extinction correction:
+		* 2MPZ: All of the magnitudes were corrected for Galactic extinction using the Schlegel et al. 1998, ApJ, 500, 525 dust maps. In the case of SuperCOSMOS, the A_λ/E(B-V) coefficients were hemisphere-dependent: ANB=4.165 and ANR=2.773 in the North (δ1950>2.5), ASB=4.011 and ANR=2.778 in the South (δ1950<2.5), and AI=2.016 for the entire sky. 2MASS J/H/K_m_k20fe magnitudes use A_λ/E(B-V) from Cardelli et al. (1989), whereas for WISE w?mpro magnitudes the coefficients are AW1/EBV=0.231 and AW2/EBV=0.194 (Flaherty et al. 2007).
+		* WISExSUPERCOSMOS: 2) All of the magnitudes were corrected for Galactic extinction using the Schlegel et al. 1998, ApJ, 500, 525 dust maps, with revised coefficients derived from Schlafly & Finkbeiner 2011. In the case of SuperCOSMOS, the Aλ/E(B-V) coefficients were AB/EBV=3.44 and AR/EBV=2.23, whereas for WISE w?mpro magnitudes they were AW1/EBV=0.169 and AW2/EBV=0.130 (Indebetouw et al. 2005). Note that these coefficients were substantially revised with respect to those used for 2MPZ.
+
+* With that caveat, here's a comparison of the W1 and W2 measurements in the two catalogs, which appear to be in excellent agreement. 
+
+|W1 and W2 between 2MPZ and WISExSCOS|
+|---|
+|[[images/251114/w_comparison.png]]|
+
+
+### Recomputing Stellar Masses with the Corrected K-Band magnitude
+
+* I then went ahead and did the following:
+	* Start with the 2MPZ catalog, which contains W1/W2 magnitudes and the K-band (though it has the wrong K-band to start).
+	* Match the XSC to the 2MPZ catalog to swap out the K-band reported in 2MPZ (k_m_k20fe) with the K-band reported in the XSC (k_m_ext). 
+	* The result is that I have the original 2MPZ W1/W2 measurements with the correct K-band (k_m_ext) taken from the XSC.
+	* I then compute the stellar masses in the same way:
+		* For the W1/W2, I use the Cluver+14 prescription (using photo-z's to get D_L for the absolute magntiudes).
+		* For the K-band, I use the photo-z's given in 2MPZ to get a D_L, convert the apparent K-band to absolulte K-band, and then use Emily's relation. 
+		
+|Revised Mass Calculation|Revised Mass Differences|
+|---|---|
+|[[images/251114/revised_2mpz_masses.png]]|[[images/251114/revised_2mpz_masses_differences.png]]|
+
+* Some remaining notes on the above:
+	* Technically the 2MPZ catalog has a different extinction correction, so we might have to be careful when using the W1/W2 from 2MPZ vs. W1/W2 from WISExSCOS, as noted above, instead of just combining the arrays and computing. Need to check but this extinction might affect the K-band measurements, too. Just need to verify. 
+	* 
+
+
 ---
 
 
