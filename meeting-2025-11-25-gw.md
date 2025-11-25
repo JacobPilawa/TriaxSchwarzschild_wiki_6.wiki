@@ -17,4 +17,27 @@
 |---|---|
 |[[images/251125/revised_2mpz_masses_differences_with_extinction.png]]|[[images/251125/revised_2mpz_masses_with_extinction_for_K_band.png]]|
 
+
+#### Cappellari Mass Estimate
+
+* [Cappellari (2013)](https://iopscience.iop.org/article/10.1088/2041-8205/778/1/L2) has an estimator for the stellar mass in a similar form to Emily's equation. He prefers:
+
+```{math}
+M* = 10.58 - 0.44(M_K + 23)
+```
+
+* Compared to Emily's 
+
+```{math}
+M* = 11.92 - 0.49(M_K + 26)
+```
+
+* If I use this estimator (really just swapping out the coefficients + offset=23), I get the following:
+
+|1-to-1|Differences|
+|---|---|
+|[[images/251125/CAPPELLARI_revised_2mpz_masses_differences_with_extinction.png]]|[[images/251125/CAPPELLARI_revised_2mpz_masses_with_extinction_for_K_band.png]]|
+
+
+
 ---
