@@ -1,5 +1,7 @@
 ## GW Catalog Work Home Page
 
+
+- [[meeting 2025 11 25 gw]]: Updated Cluver14 vs. K-Band Mass Comparison with K-Band Extinctions
 - [[meeting 2025 11 12 gw]]: 2MPZxWISExSUPERCOSMOS GSMF and BHMFs
 - [[meeting 2025 11 10 gw]]: First Pass at WISExSUPERCOSMOS BHMF
 - [[meeting 2025 11 04 gw]]: unWISE and AllWISE W1 and W2 magntiudes applied to MASSIVE galaxies
