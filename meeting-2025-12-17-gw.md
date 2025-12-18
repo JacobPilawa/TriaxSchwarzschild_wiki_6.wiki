@@ -51,6 +51,8 @@ M^{*} = L_{W1} \times \frac{M}{L_{W1}
 	* This is noteworthy because WSCOS cuts out W1-W2<0 from their data (though it seems they do these cuts in the observed frame and not the rest frame). 
 	
 * The two most relevant plots showing this are here:
+	* I think the Mass differences vs. Color plot is the most telling -- seems pretty clear that the majority of the low mass sources (and, in turn, the most discrepant from the K-band measurements), are located at or below W1-W2=0
+	* The other plot confirms that we're looking at the faintest (absolute) sources. Going to look to see if the redshifts for these sources are particular. 
 
 |Mass differences vs. Color| Mass differences vs. Absolute W1 Magnitude|
 |---|---|
