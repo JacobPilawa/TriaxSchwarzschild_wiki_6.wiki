@@ -1,6 +1,7 @@
 ## GW Catalog Work Home Page
 
 
+- [[meeting 2025 12 17 gw]]: Tracking down stragglers + simplified mass J23 prescription testing
 - [[meeting 2025 12 05 gw]]: Diagnostics for the Meeting/Overleaf
 - [[meeting 2025 11 25 gw]]: Updated Cluver14 vs. K-Band Mass Comparison with K-Band Extinctions
 - [[meeting 2025 11 12 gw]]: 2MPZxWISExSUPERCOSMOS GSMF and BHMFs
