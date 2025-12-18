@@ -1,6 +1,7 @@
 ## Context
 
 * Following up on some of the things we discussed in the meeting yesterday with the Vaderbilt folks. Mostly testing the alterate J23 approach to the mass estimation, as well as trying to track down what's going on with the "straggler" low stellar mass sources.
+* I have some diagnositcs on the J23 (simple, L_W1) mass prescription, as well as tracking down the stragglers with low M*. Going to now to turn to comparing some individual sources that have dynamical Mbh to comapre the inferred values vs. true values.
 
 
 ## Diagnostics
