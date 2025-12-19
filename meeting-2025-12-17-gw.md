@@ -28,9 +28,10 @@ M^{*} = L_{W1} \times \frac{M}{L_{W1}}
 ```
 
 * Getting stellar mass from L alone:
-```{math}
-\log_{10} M_\star = -12.62185 + 5.00155\,\log_{10}(L_{W1}) - 0.43857\,\left[\log_{10}(L_{W1})\right]^2 + 0.01593\,\left[\log_{10}(L_{W1})\right]^3
-
+```math
+\log_{10} M_\star = -12.62185 + 5.00155\,\log_{10}(L_{W1})
+- 0.43857\,\left[\log_{10}(L_{W1})\right]^2
++ 0.01593\,\left[\log_{10}(L_{W1})\right]^3
 ```
 
 * And if I apply these prescriptions to our data, I get the following:
