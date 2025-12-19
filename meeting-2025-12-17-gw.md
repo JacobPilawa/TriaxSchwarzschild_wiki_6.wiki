@@ -24,7 +24,7 @@ L(band)/L_\odot = 10^{-0.4(M(band) - M_\odot(band))}
 
 * Getting stellar mass with L and M/L
 ```math
-M^{*} = L_{W1} \times \frac{M}{L_{W1}
+M^{*} = L_{W1} \times \frac{M}{L_{W1}}
 ```
 
 * Getting stellar mass from L alone:
