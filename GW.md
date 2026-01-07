@@ -1,6 +1,8 @@
 ## GW Catalog Work Home Page
 
 
+
+- [[meeting 2026 01 06 gw]]: Comparing W1/W2 Mbh vs. Dynamical Mbh; More work on straggerls/simpler J23 prescription
 - [[meeting 2025 12 17 gw]]: Tracking down stragglers + simplified mass J23 prescription testing
 - [[meeting 2025 12 05 gw]]: Diagnostics for the Meeting/Overleaf
 - [[meeting 2025 11 25 gw]]: Updated Cluver14 vs. K-Band Mass Comparison with K-Band Extinctions
