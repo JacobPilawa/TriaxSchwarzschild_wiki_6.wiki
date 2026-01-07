@@ -33,11 +33,11 @@
 
 |1-to-1|Residuals|
 |---|---|
-|[[images/260106/comparison_plot.png]]|[[images/260106/resid.png]]|
+|[[images/260106/comparison_plot_upperlimits.png]]|[[images/260106/resid.png]]|
 
 
 
-#### Simpler J23 Stellar Mass Prescription 
+#### Simpler J23 Stellar Mass Prescription (from last time, to discuss)
 
 * First, here's a quick comparison of the M* obtained from the "simple" J23 prescription which uses W1 luminosity alone, compared with the prescription which takes the W1-W2 color into account. 
 * For clarifying, here are the two most relevant expressions for calculating the masses:
@@ -71,7 +71,7 @@ M^{*} = L_{W1} \times \frac{M}{L_{W1}}
 |---|---|---|
 |[[images/251218/one_to_one.png]]|[[images/251218/residuals.png]]|[[images/251218/residuals_log_scale.png]]|
 
-#### Tracking down the Low M* Tail of Sources
+#### Tracking down the Low M* Tail of Sources (a bit from last time, to discuss)
 
 * We also have been curious about the low-lying tail of sources in this plot:
 
@@ -91,6 +91,27 @@ M^{*} = L_{W1} \times \frac{M}{L_{W1}}
 |[[images/251218/plot1.png]]|[[images/251218/plot2.png]]|
 
 * Maybe a path forward is to first apply the same W1-W2<0 cut to the 2MPZ data and see how things are cleaned up. Alternatively, we can also do the cut in the rest-frame, but that probably requires us to look a bit into the general population of W1-W2 colors for the galaxies we expect in our sample. 
+
+#### (some follow up on stragglers, 1/7/2026)
+
+* It's a bit complicated to disentangle why exactly we have the low lying tail of straggler points (since in the plot with the stragglers, we only have the K-band measurements for the 2MPZ galaxies, rather than also for the full WSCOS ~18 million galaxies).
+* With that said, I've plotted the rest frame color vs. inferred stellar mass (with the J23 prescription), colored by either 2MPZ or WSCOS catalog (the source catalog for each point). Note that I've also included one with contour lines, but note I had to drastically downsample the points to get the kernel density estimate to run in a reasonable time.
+	* It seems like there's less of a bias between catalogs, and that both catalogs have a number of sources that are pretty low in stellar mass. It doens't appear like it's being driven by 2MPZ or WSCOS, but likely just some contaminating sources that are not flagged as stars, etc.
+	
+* At this level, it seems like we might just have to impose some lower stellar mass cutoff (1e7 Msun?) to clear out the low-lying points. I'm not sure there will be a nice method to disentangle the stragglers from the main population.
+	* Currently I'm looking into more than just the W1-W2 colors (we also have R and B band measurements), and I'll see if I can make any sense of those results!
+	
+|Scatter plot|25x downsampled contours|
+|---|---|
+|[[images/260106/color_mass_distributions.png]]|[[images/260106/color_mass_distributions_contours.png]]|
+
+
+* I've also added a plot of the histograms for each catalog, and a plot of the M* vs. W1 absolute magnitude. These are just trying to see what the data looks like; they're not necessarily the most informative. 
+
+
+|Histogram|Mass vs. W1 abs mag|
+|---|---|
+|[[images/260106/hist_distributions.png]]|[[images/260106/mass_versus_W1.png]]|
 
 
 ---
