@@ -9,6 +9,43 @@ This document compiles and compares black hole mass measurements from two semina
 
 ---
 
+## Data Sources & Parent Samples
+
+### McConnell & Ma (2013)
+
+- **Base source**: Online BH mass compilation at http://blackhole.berkeley.edu
+- **Previous compilation**: Updates Gultekin et al. (2009) which had 49 objects
+- **New additions**: 27 new BH mass measurements
+- **Updates**: 18 revised masses from improved data/modeling
+- **Distance updates**: 44 galaxies with revised distances (primarily SBF measurements from Tonry et al. 2001, Blakeslee et al. 2009/2010)
+- **Sample size**: 72 galaxies with dynamical BH mass measurements
+- **Methods**: Stellar dynamics (~42), gas dynamics (~15), water masers (~12)
+
+### van den Bosch (2016)
+
+- **Base source**: 97 galaxies from McConnell & Ma's online compilation
+- **Additions from other compilations**:
+  - 4 from Gultekin et al. (2009a)
+  - 4 from Kormendy & Ho (2013)
+  - 15 from Saglia et al. (2016)
+- **New/upated measurements** (39 objects):
+  - Gebhardt et al. (2001), Merritt et al. (2001)
+  - Valluri et al. (2005), Barth et al. (2009)
+  - Kormendy et al. (2010), Seth et al. (2010)
+  - Neumayer et al. (2012), Lyubenova et al. (2013)
+  - de Lorenzi et al. (2013), Scharwachter et al. (2013)
+  - Onken et al. (2014), Nguyen et al. (2014)
+  - Gultekin et al. (2014), Yildirim et al. (2015)
+  - Onishi et al. (2015), Walsh et al. (2015/2016)
+  - Barth et al. (2016), Thomas et al. (2016)
+  - Greene et al. (2016), Onishi et al. (2016)
+- **HST/STIS spectroscopy** (80 objects): Beifiori et al. (2009, 2012)
+- **Reverberation-mapped AGN** (24 included): Bentz et al. (2015) - scaled using virial factor f = 4.31±1.05
+- **Sample size**: ~230 objects (including upper limits and reverberation-mapped BHs)
+- **Methods**: Stellar dynamics (~50), gas dynamics (~70), water masers (~25), reverberation mapping (~50), mixed/other (~35)
+
+---
+
 ## 1. McConnell & Ma (2013) Black Hole Mass Table
 
 The McConnell & Ma paper compiles **72 galaxies** with dynamical black hole mass measurements.
