@@ -18,8 +18,10 @@
 * One interesting note -- I have been trying to play around with AI agents recently, and fed it both the MM13 and vdb16 papers. I then asked it to compare and constrast the samples/generate samples/figure out overlapping sources, etc:
 	* [[research_notes]]
 	
-* I was also curious how it would do at compiling some BH mass literature. Need to verify this, but I found 
-	* [[test_bh_compilation]]
+* I was also curious how it would do at compiling some BH mass literature. Need to verify this, but I tested two different models, and then asked a third model to compare the two compilations to create a master "summary" document:
+	* Version 1: [[test_bh_compilation]]
+	* Version 2: [[research_glm]]
+	* Summary: [[combination]]
 
 
 #### (VDB+16) Comparing Dynamical Mbh to W1/W2 Inferred Mbh
