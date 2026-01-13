@@ -15,6 +15,10 @@
 ### Diagnostics
 
 
+* One interesting note -- I have been trying to play around with AI agents recently, and fed it both the MM13 and vdb16 papers. I then asked it to compare and constrast the samples/generate samples/figure out overlapping sources, etc:
+	* 
+
+
 #### (VDB+16) Comparing Dynamical Mbh to W1/W2 Inferred Mbh
 
 * First, here's a (large) plot showing the matching procedure for the galaxies that I can confidently match. To get these matches, I basically cross-matched the coordinates between VDB+16's table and our catalog. I'm plotting all sources within ~0.1 degree of the target source, and I'm only keeping "matches" which have the nearest separation at 2 arcsec or less. 
@@ -38,14 +42,14 @@
 
 #### (MM13) Comparing Dynamical Mbh to W1/W2 Inferred Mbh
 
-* Following Chung-Pei's email, I also tracked down as many of the matching sources in MM13 that I could find, and have the results plotted here. Again, this was a quick-and-dirty test, but I maanged to find ~30 sources in MM13 that I also have in WISE. Here's the arcsec separations to start:
+* Following Chung-Pei's email, I also tracked down as many of the matching sources in MM13 that I could find, and have the results plotted here. Again, this was a quick-and-dirty test, but I maanged to find ~40/72 sources in MM13 that I also have in WISE. Here's the arcsec separations to start:
 
 
-|Arcsec sep. for the ~30 matches|
+|Arcsec sep. for the ~40 matches|
 |---|
 |[[images/260106/sep_arcsec_mm_matches.png]]|
 
-* And here's a larger plot showing the target source with all sources within 0.1 degree around it. You can see here how nice these ~160 sources are matched:
+* And here's a larger plot showing the target source with all sources within 0.1 degree around it. 
 
 |Matching Radii|
 |---|
@@ -58,6 +62,8 @@
 |---|---|
 |[[images/260106/comparison_plot_upperlimits_MM13.png]]|[[images/260106/resid_mm13.png]]|
 
+
+#### A quick comparison of the MM13 and 
 
 #### Simpler J23 Stellar Mass Prescription (from last time, to discuss)
 
