@@ -16,7 +16,7 @@
 
 
 * One interesting note -- I have been trying to play around with AI agents recently, and fed it both the MM13 and vdb16 papers. I then asked it to compare and constrast the samples/generate samples/figure out overlapping sources, etc:
-	* 
+	* [[research_notes]]
 
 
 #### (VDB+16) Comparing Dynamical Mbh to W1/W2 Inferred Mbh
