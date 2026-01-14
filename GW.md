@@ -2,6 +2,7 @@
 
 
 
+- [[meeting 2026 01 14 gw]]: Highest and Lowest Mass Galaxies; K-Correction Sanity Checks; W1 vs. Color Trends; Removing Intrinsic Scatter from Mbh
 - [[meeting 2026 01 06 gw]]: Comparing W1/W2 Mbh vs. Dynamical Mbh; More work on straggerls/simpler J23 prescription
 - [[meeting 2025 12 17 gw]]: Tracking down stragglers + simplified mass J23 prescription testing
 - [[meeting 2025 12 05 gw]]: Diagnostics for the Meeting/Overleaf
