@@ -151,3 +151,21 @@
 |[[images/260115/260115_mstar_distributions.png]]|
 
 
+## A quick note on MM13 Comparison
+
+* I've also started to look into why we might not find any "matches" in the coordinate matching with the MM13 set of sources. This is still a work in progress.
+* I started with the 73 galaxies in the MM13 table, and was able to find coordinates (in my code) for 69 out of 73. The four missing are:
+	* Milky Way
+	* A1836-BCG
+	* A3565-BCG
+	* Circinus
+* I then plotted the search results for all the galaxies, rather than those that I found a match for only. It really does seem like ~half of the MM13 sources are simply not in the WSCOS/2MPZ catalogs for whatever reason, rather than the catalogs having the sources and me finding the matches incorrectly. Notice the jump in nearest separation in the titles -- we go from ~1.5" at worst to nearly 30 arcsec. 
+
+|Full result of matching|
+|---|
+|[[images/260115/all_matches_combined_MM13_full.png]]|
+
+* Trying to spot check a few now for why they didn't make the final catalog.
+
+---
+
