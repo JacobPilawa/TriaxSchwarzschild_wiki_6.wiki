@@ -79,8 +79,8 @@
 
 * Immediately the redshift distribution for the lowest mass galaxies stood out to me, so I plotted this a bit more clearly:
 	* It seems like the lowest mass galaxies are preferentially at z<0.01 or so, whereas the higher mass galaxies have very few galaxies in this region. More specifically:
-		* $\log(M_\star) < 7$: 4438 galaxies with zPhoto_Corr < 0.011
-		* $7 \leq \log(M_\star) \leq 12$: 10154 galaxies with zPhoto_Corr < 0.011
+		* $\log(M_\star) < 7$: 4547 galaxies with zPhoto_Corr < 0.011
+		* $7 \leq \log(M_\star) \leq 12$: 10045 galaxies with zPhoto_Corr < 0.011
 		* $\log(M_\star) > 12$: 0 galaxies with zPhoto_Corr < 0.011
 
 |Zoomed redshift distribtuion|
