@@ -11,9 +11,9 @@
 * Here's a quick comparison of the stellar masses before and after the k-correction fix, plotted as a function of redshift. 
 	* Note that I had to slightly downsample the points here due to some memory constraints, but I can clean this up at a future point if we'd like:
 
-|Before and After|
-|---|
-|[[images/260115/quick_comparison.png]]|
+|Before and After|One-to-One
+|---|---|
+|[[images/260115/quick_comparison.png]]|[[images/260115/good_bad.png]]|
 
 * Here are two sanity plots showing that the updated k-correction is being done properly. 
 
@@ -118,3 +118,36 @@
 # Final Catalog 
 
 * We can now start discussing what exactly we want to pass over to Maria and Nicco. 
+* A quick summary of how this final catalog was constructed:
+	* Start with 2MPZ data, from [here](http://ssa.roe.ac.uk/TWOMPZ.html). Most relevant columns are WISEX, WISEID, RA, DEC, W1MCORR, W2MCORR, ZPHOTO. This data should have 934,175 sources.
+	* Also download WISExSCOS and the mask from [here](http://ssa.roe.ac.uk/WISExSCOS.html). The relevant columns here are wiseX, wiseID, w1mCorr, w2mCorr, zPhoto_Corr, ra, and dec.
+		* After applying the HEALPIX mask to the WSCOS data, there should be 18,675,715 sources in that dataset.
+	* I then cross-check the two catalogs for overlapping sources based on the wiseID columns, and I find that there are 5923 repeated sources in the two catalogs. I remove these from the 2MPZ catalog before merging both the 2MPZ and WSCOS catalogs. I am left with 19,603,967 sources from the two catalogs. 
+
+* With the catalogs in hand, we can start calculating "value-added" quantities like the stellar mass and black hole mass. More specifically, we:
+	* Start by converting the W1 and W2 magnitudes to fluxes. I'm assuming:
+		* W1 zeropoint = 309.54 Jy
+		* W2 zeropoint = 171.79 Jy
+	* We then k-correct the W1 flux by multiplying the observed flux by e^(-2.614*z), where z is the redshift. This is from Table 2 of J23.
+	* We also k-correct the W1-W2 color following the prescription in J23. Specifically, we calculate the observed color from the W1 and W2 columns, and also calculate the delta_color parmaeter from J23 (note: this prescription only extends to to z=0.5, and we have a handful of sources outside of this range).
+		* **important note:** J23 specifies that colors should be clipped to be between -0.2 and 0.4; I am clipping the rest-frame (i.e., k-corrected) colors to be in this range, **not** the observed colors. 
+	* I then compute the W1 absolute magnitude and then luminosity using M_W1_SUN = 3.24 and the k-corrected W1 flux. Distances are computed as the luminosity distance to the object's given redshift assuming H0=70 and Omega_M0 =0.3.
+	* The mass-to-light ratio is then computed from the J23 equation: ML = 10 ** (-0.376 - 1.053 * (W1-W2, rest frame)). Again, note that the W1-W2 rest frame colors are clipped to be between -0.2 and 0.4 in this expression.
+	* The final stellar mass is then this M/L * L_{W1}.
+	* Black holes are then "painted-in" based on their stellar mass using the mean relation from MM13: logMbh = 8.46 + 1.05*(logMstellar - 11)
+	
+* Additional cuts done:
+	* We saw that there was a number of sources with z<0.011 or so which had suspiciouslly small masses. As a first pass, I have cut out all sources below z<0.01. Doing so, I am left with 19,586,966 sources. 
+
+#### Diagnostics from this catalog
+
+|W magnitude distributions|
+|---|
+|[[images/260115/260115_w_distributions_horizonal.png]]|
+
+
+|Mstar distributions for redshift bins|
+|---|
+|[[images/260115/260115_mstar_distributions.png]]|
+
+
