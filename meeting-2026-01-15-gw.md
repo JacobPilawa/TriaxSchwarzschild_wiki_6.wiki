@@ -83,7 +83,7 @@
 		* $7 \leq \log(M_\star) \leq 12$: 10045 galaxies with zPhoto_Corr < 0.011
 		* $\log(M_\star) > 12$: 0 galaxies with zPhoto_Corr < 0.011
 
-|Zoomed redshift distribtuion|
+|Case|Zoomed redshift distribtuion|
 |---|---|
 |diff. x-axis ranges    |[[images/260115/zdist1.png]]|
 |identical x-axis ranges|[[images/260115/zdist2.png]]|
@@ -101,7 +101,7 @@
 
 * Here are some similar histograms for the high mass galaxy case:
 
-|Zoomed redshift distribtuion|
+|Case|Zoomed redshift distribtuion|
 |---|---|
 |identical x-axis ranges|[[images/260115/zdist2_highmass.png]]|
 |identical ranges, colored by sample|[[images/260115/zdist3_highmass.png]]|
