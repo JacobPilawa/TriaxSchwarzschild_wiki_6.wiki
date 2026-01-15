@@ -40,7 +40,7 @@
 
 |W1 vs. Color|
 |---|
-|[[images/260114/w1_versus_color.png]]|
+|[[images/260115/w1_versus_color.png]]|
 
 
 #### Comparison of dynamical Mbh vs W1-W2 Mbh without scatter
