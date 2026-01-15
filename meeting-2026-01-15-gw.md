@@ -150,6 +150,16 @@
 |---|
 |[[images/260115/260115_mstar_distributions.png]]|
 
+|GSMF (in redshift bins)|GSMF (single bin)|
+|---|---|
+|[[images/260115/GSMF_260114-1.png]]|[[images/260115/GSMF_260115_single_redshift_bin-1.png]]|
+
+* Note that the BH Mass functions here DO NOT introduce any scatter to the relation, which I think is part of the reason for the large disagreement between our curve and the curve from Emily.
+
+|BHMF (in redshift bins)|BHMF (single bin)|
+|---|---|
+|[[images/260115/BHMF_260115-1.png]]|[[images/260115/BHMF_260115_single_redshift_bin-1.png]]|
+
 
 ## A quick note on MM13 Comparison
 
