@@ -103,6 +103,6 @@
 
 |Case|Zoomed redshift distribtuion|
 |---|---|
-|identical x-axis ranges|[[images/260115/zdist2_highmass.png]]|
-|identical ranges, colored by sample|[[images/260115/zdist3_highmass.png]]|
+|identical x-axis ranges|[[images/260115/z_dist2_highmass.png]]|
+|identical ranges, colored by sample|[[images/260115/z_dist3_highmass.png]]|
 
