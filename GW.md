@@ -2,7 +2,7 @@
 
 
 
-- [[meeting 2026 01 15 gw]]: Working
+- [[meeting 2026 01 15 gw]]: K-Correction Bug Fix; Preparing "Conservative" Catalog for Maria+Nicco
 - [[meeting 2026 01 06 gw]]: Comparing W1/W2 Mbh vs. Dynamical Mbh; More work on straggerls/simpler J23 prescription
 - [[meeting 2025 12 17 gw]]: Tracking down stragglers + simplified mass J23 prescription testing
 - [[meeting 2025 12 05 gw]]: Diagnostics for the Meeting/Overleaf
