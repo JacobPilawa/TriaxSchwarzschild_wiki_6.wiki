@@ -8,6 +8,13 @@
 
 #### K-Correction Error and Sanity Checks
 
+* Here's a quick comparison of the stellar masses before and after the k-correction fix, plotted as a function of redshift. 
+	* Note that I had to slightly downsample the points here due to some memory constraints, but I can clean this up at a future point if we'd like:
+
+|Before and After|
+|---|
+|[[images/260115/quick_comparison.png]]|
+
 * Here are two sanity plots showing that the updated k-correction is being done properly. 
 
 |W1 K Correction|W1-W2 K correction|
@@ -106,3 +113,8 @@
 |identical x-axis ranges|[[images/260115/z_dist2_highmass.png]]|
 |identical ranges, colored by sample|[[images/260115/z_dist3_highmass.png]]|
 
+
+
+# Final Catalog 
+
+* We can now start discussing what exactly we want to pass over to Maria and Nicco. 
