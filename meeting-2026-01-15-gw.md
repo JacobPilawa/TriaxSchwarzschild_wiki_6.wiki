@@ -65,7 +65,7 @@
 
 |Stellar Mass Histogram|
 |---|
-|[[images/260114/mstar_dist.png]]|
+|[[images/260115/mstar_dist.png]]|
 
 * I then split these into three groups, with the goal of seeing whether grouping by mass reveals any trends with color or redshift.
 	* Msun < 1e7
@@ -75,7 +75,7 @@
 
 |Mass Group Distributions|
 |---|
-|[[images/260114/distributions_split.png]]|
+|[[images/260115/distributions_split.png]]|
 
 * Immediately the redshift distribution for the lowest mass galaxies stood out to me, so I plotted this a bit more clearly:
 	* It seems like the lowest mass galaxies are preferentially at z<0.01 or so, whereas the higher mass galaxies have very few galaxies in this region. More specifically:
@@ -85,9 +85,9 @@
 
 |Zoomed redshift distribtuion|
 |---|---|
-|diff. x-axis ranges    |[[images/260114/zdist1.png]]|
-|identical x-axis ranges|[[images/260114/zdist2.png]]|
-|identical ranges, colored by sample|[[images/260114/zdist3.png]]|
+|diff. x-axis ranges    |[[images/260115/zdist1.png]]|
+|identical x-axis ranges|[[images/260115/zdist2.png]]|
+|identical ranges, colored by sample|[[images/260115/zdist3.png]]|
 
 * So at least for the lowest mass galaxies, we're probably fine to simply impose a lower bound of z=0.01 on the data,
 
@@ -103,8 +103,8 @@
 
 |Zoomed redshift distribtuion|
 |---|---|
-|identical x-axis ranges|[[images/260114/zdist2_highmass.png]]|
-|identical ranges, colored by sample|[[images/260114/zdist3_highmass.png]]|
+|identical x-axis ranges|[[images/260115/zdist2_highmass.png]]|
+|identical ranges, colored by sample|[[images/260115/zdist3_highmass.png]]|
 
 * Likewise for the high mass galaxies, we can probably restrict the redshift to be z<0.5 to greatly clean up the high mass end of galaxies too.
 
