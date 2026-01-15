@@ -94,10 +94,10 @@
 
 #### Highest Mass Galaxies
 
-* It also seems like we can explain most of the high mass galaxies with the redshift distributions too. To my eye, it seems like the most massive galaxies are preferentially at z>0.5 or so, which is also roughly the redshift range quoted as being "reliable" in the WSCOS catalog. More specifically:
+* It also seems like maybe of the very large galaxies (>10^12 Msun) have their masses reduced from the proper k-correction, so it's not clear we still have the popoulation of high mass galaxies which concern us:
 	* $\log(M_\star) < 7$: 0 galaxies with zPhoto_Corr > 0.5
-	* $7 \leq \log(M_\star) \leq 12$: 8 galaxies with zPhoto_Corr > 0.5
-	* $\log(M_\star) > 12$: 2073 galaxies with zPhoto_Corr > 0.5
+	* $7 \leq \log(M_\star) \leq 12$: 2081 galaxies with zPhoto_Corr > 0.5
+	* $\log(M_\star) > 12$: 0 galaxies with zPhoto_Corr > 0.5
 
 * Here are some similar histograms for the high mass galaxy case:
 
@@ -105,8 +105,4 @@
 |---|---|
 |identical x-axis ranges|[[images/260115/zdist2_highmass.png]]|
 |identical ranges, colored by sample|[[images/260115/zdist3_highmass.png]]|
-
-* Likewise for the high mass galaxies, we can probably restrict the redshift to be z<0.5 to greatly clean up the high mass end of galaxies too.
-
-
 
