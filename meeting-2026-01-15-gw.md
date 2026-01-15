@@ -85,9 +85,9 @@
 
 |Case|Zoomed redshift distribtuion|
 |---|---|
-|diff. x-axis ranges    |[[images/260115/zdist1.png]]|
-|identical x-axis ranges|[[images/260115/zdist2.png]]|
-|identical ranges, colored by sample|[[images/260115/zdist3.png]]|
+|diff. x-axis ranges    |[[images/260115/z_dist1.png]]|
+|identical x-axis ranges|[[images/260115/z_dist2.png]]|
+|identical ranges, colored by sample|[[images/260115/z_dist3.png]]|
 
 * So at least for the lowest mass galaxies, we're probably fine to simply impose a lower bound of z=0.01 on the data,
 
