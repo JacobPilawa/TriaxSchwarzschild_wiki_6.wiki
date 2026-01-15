@@ -145,7 +145,6 @@
 |---|
 |[[images/260115/260115_w_distributions_horizonal.png]]|
 
-
 |Mstar distributions for redshift bins|
 |---|
 |[[images/260115/260115_mstar_distributions.png]]|
@@ -159,6 +158,13 @@
 |BHMF (in redshift bins)|BHMF (single bin)|
 |---|---|
 |[[images/260115/BHMF_260115-1.png]]|[[images/260115/BHMF_260115_single_redshift_bin-1.png]]|
+
+* And one last diagnostic -- here's the W1/W2 mass vs. K-band mass comparison for this filtered dataset:
+	* Need to investigate this slope a bit, but putting this all together just prior to the meeting!
+
+|K-band vs. W1/W2 masses|
+|---|
+|[[images/260115/filtered_k_band_comp.png]]|
 
 
 ## A quick note on MM13 Comparison
