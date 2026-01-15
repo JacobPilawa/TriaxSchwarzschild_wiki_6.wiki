@@ -49,7 +49,7 @@
 
 |Case|1-to-1|Residuals|
 |---|---|---|
-|MM13 |[[images/260115/comparison_plot_upperlimits_MM13_no_scatter.png]]|[[images/260115/resid_mm13_no_scatter.png]]|
+|MM13 |[[images/260115/comparison_plot_upperlimits_mm13_no_scatter.png]]|[[images/260115/resid_mm13_no_scatter_no_upper_lim.png]]|
 |vdb16|[[images/260115/comparison_plot_upperlimits_vdb16_no_scatter.png]]|[[images/260115/resid_vdb16_no_scatter_no_upper_lim.png]]|
 
 
