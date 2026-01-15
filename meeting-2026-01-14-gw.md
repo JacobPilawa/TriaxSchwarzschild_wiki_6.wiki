@@ -14,16 +14,6 @@
 |[[images/260114/w1_versus_color.png]]|
 
 
-#### K-Correction Sanity Check
-
-* The first thing I did was create a few sanity plots for the k-corrections. In these panels, I'm showing (a) the ratio of the W1 flux (rest over observed), and then the difference in rest frame colors vs. observed colors. 
-	* Both of these plots are in line with our expectations (the figures in the Appendix of J23, also given as the equations in the Table in the text):
-	
-|W1 K Correction|W1-W2 K correction|
-|---|---|
-|[[images/260114/w1_k_correction_sanity.png]]|[[images/260114/color_k_correction_sanity.png]]|
-
-
 #### Comparison of dynamical Mbh vs W1-W2 Mbh without scatter
 
 * Up to now, I had been drawing Mbh from Mstellar using the intrinsic scatter quoted in MM13, but it's probably most fair to simply use the mean relation for the comparisons we have been doing. I've reprocessed the comparison with Remco and with MM13, and here are those results:
