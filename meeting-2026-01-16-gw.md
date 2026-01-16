@@ -49,7 +49,7 @@
 
 |Fig 2, Duey+25|
 |---|
-||[[images/260116/duey25.png]]
+|[[images/260116/duey25.png]]|
 
 
 
