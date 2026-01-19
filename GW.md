@@ -2,7 +2,7 @@
 
 
 
-- [[meeting 2026 01 19 gw]]: C14 vs. J23 with Proper k-corrections; Finally Making Sense of Our Results
+- [[meeting 2026 01 17 gw]]: C14 vs. J23 with Proper k-corrections; Finally Making Sense of Our Results
 - [[meeting 2026 01 16 gw]]: Checking to see if our k-corrections are reasonable
 - [[meeting 2026 01 15 gw]]: K-Correction Bug Fix; Preparing "Conservative" Catalog for Maria+Nicco
 - [[meeting 2026 01 06 gw]]: Comparing W1/W2 Mbh vs. Dynamical Mbh; More work on straggerls/simpler J23 prescription
