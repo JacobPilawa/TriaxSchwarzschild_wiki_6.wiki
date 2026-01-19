@@ -100,6 +100,19 @@
 
 * Note that this still does the simple 1/Vmax method, and that we'll want to use the Leja+20 poisson process method, but I needed something here for reference.
 
+
+#### Comparison with K-Band
+
+* I've also replotted the K-band stellar masses vs. the stellar masses presented above (J23, C14, and C14 no clipped):
+	* It's certainly true that the naive line-of-best fit agrees more with the C14 and C14 clipped data vs. the J23 prescription, but it's probably not best we read too much into the actual fits. 
+* Note that the top panels are the one-to-one plots; bottom are the same but plotted as residuals. 
+
+|K-Band Comparison|
+|---|
+|[[images/260119/3panel_Mstar_comparison.png]]|
+|[[images/260119/3panel_Mstar_diff_hist.png]]|
+
+
 ---
 
 
