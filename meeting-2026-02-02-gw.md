@@ -136,6 +136,8 @@
 
 * [Utilizing stellar mass estimates to identify gravitational wave host galaxies](https://academic.oup.com/mnras/article/539/3/1879/8106602)
 	* Probably the most similar set of results to ours -- they compare a variety of different photometric stellar mass estiamtes to the GAMA SED results, as well as Cappellari's method. 
+	* "We observed that the methods using WISE magnitudes (Jarrett’s, Cluver’s, and Kettlety’s) tend to underestimate the M∗ values for massive galaxies (M∗ > 1010 M), whereas this trend is less pronounced for Cappellari’s method."
+	
 
 |One-to-One|Differences|
 |---|---|
