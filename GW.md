@@ -2,6 +2,7 @@
 
 
 
+- [[meeting 2026 02 02 gw]]: Trying to understand the K-band vs. W1/W2 offset
 - [[meeting 2026 01 17 gw]]: C14 vs. J23 with Proper k-corrections; Finally Making Sense of Our Results
 - [[meeting 2026 01 16 gw]]: Checking to see if our k-corrections are reasonable
 - [[meeting 2026 01 15 gw]]: K-Correction Bug Fix; Preparing "Conservative" Catalog for Maria+Nicco
