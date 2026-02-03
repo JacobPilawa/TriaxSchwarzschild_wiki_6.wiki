@@ -134,6 +134,13 @@
 ### Some literature results I've come across
 
 
+* [Utilizing stellar mass estimates to identify gravitational wave host galaxies](https://academic.oup.com/mnras/article/539/3/1879/8106602)
+	* Probably the most similar set of results to ours -- they compare a variety of different photometric stellar mass estiamtes to the GAMA SED results, as well as Cappellari's method. 
+
+|One-to-One|Differences|
+|---|---|
+|[[images/260203/b.png|[[images/260203/c.png|
+
 * [Galaxy and Mass Assembly (GAMA): Stellar-to-dynamical Mass Relation. I. Constraining the Precision of Stellar Mass Estimates](https://iopscience.iop.org/article/10.3847/1538-4357/acde56/pdf)
 	* Comparison of dynamical vs. stellar masses for the GAMA galaxies which appears to show a ~fixed offset between the two mass estimates:
 	
@@ -144,4 +151,11 @@
 * [On the Masses of Galaxies in the Local Universe](https://arxiv.org/pdf/1009.1620)
 	* Direct comparison of dynamical vs "stellar" masses for a sample of galaxies which appear to be qualitatively similar to our results 
 	* Could maybe be that the M_K relation is fit to dynamical masses, whereas the WISE W1 and W2 are calibrated to SED masses?
+	
+* [Photometric versus dynamical stellar masses and their impact on scaling relations in nearby disc galaxies](https://arxiv.org/pdf/2502.19472v2#:~:text=available%20for%20nearby%20galaxies,point)
+	* Seems to find a ~0.05 dex offset between dynamical and photometric stellar masses, with dynamical being slightly higher on average.
+	
+	
+* Other thoughts
+	* Is there some implicit assumption about the IMF between the W1/W2 mass calibration and the other calibrations? For example, the GAMA stellar masses that are used to calibrate the W1 and W2 masses assume a Chabrier 2003 IMF, and apparently the net effect is that converting a Salpeter-based mass to Chabrier-based mass increases the mass by a factor of ~1.8, or about 0.25 dex. Still trying to figure out if this is relevant for our work; as I said, GAMA calibrates with a Chabrier IMF
 	
