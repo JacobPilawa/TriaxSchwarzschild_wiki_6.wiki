@@ -354,4 +354,10 @@ All 95 matched galaxies have Paper I masses. 73 galaxies also have masses from P
 |UGC 10918|264.389|11.122|100.200|77.646|0.018|10.120|10.135|9.310|9.310|0.498|0.484|-25.141|-25.194|-0.020|0.028|0.026|101843625946.241|0.626|1.023|0.761|0.442|11.790|-25.749|11.790|10.805|11.018|10.890|10.653|10.540|11.525|11.545|
 
 
+* For one last test, I tried to full compute the stellar masses for MASSIVE galaxies using the data in Table 3 of MASSIVE I versus the data in my catalog. Looking into the very minor differences I am seeing (I think it comes from rounding some of the K band mags and the extinctions, but it's basically a perfect recovey):
+
+|Test of K Band Masses|
+|---|
+|[[images/260210/testplot.png]]|
+
 </details>
