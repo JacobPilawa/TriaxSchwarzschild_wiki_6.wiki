@@ -207,7 +207,7 @@
 |Wise vs. Kband (D_L and zPhoto mixed)|[[images/260210/wise_vs_kband_masses.png]]|
 
 
-<details> <summary> I've also had AI put together a table of some of the relevant quantities for the MASSIVE match. Here are those notes </summary>
+<details> <summary> Here are some notes and extended tables related to the matching. I asked AI to throw this together just before the meeting so I still need to spot check things, but it looks broadly consistent with my work. </summary>
 
 ## Paper I Mass Calculation
 
