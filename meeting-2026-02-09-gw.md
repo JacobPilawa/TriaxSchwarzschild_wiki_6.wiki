@@ -1,24 +1,3 @@
-## Context
-
-* Things to check:
-	- effect of k-corrections on magntiudes for both k band and W1 and W2
-	- effect of k-corrections of stellar mass for both k band and W1 and W2 methods
-	- comparison of stellar masses for massive survey
-		- k band apparent comp
-		- stellar mass from capellari vs table
-		- stellar mass from lm24 vs table
-		- distance comp table vs redshift
-		
-what i have put together
-- original mstar comp grid
-- w1 before and after k correction
-- w1-w2 before and after k correction
-- W1 and W2 stellar masses with and without k-correction
-- original mstar comp grid but comparing Kband vs non-k-corrected values. note that the fiducial k-band is also not k-corrected
-
-
-# Context
-
 ## K-Correction Investigations
 
 #### W1 and W2 Sanity Plots
