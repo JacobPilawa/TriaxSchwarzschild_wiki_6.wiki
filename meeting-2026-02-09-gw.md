@@ -57,6 +57,8 @@
 
 ##### Matched Galaxies (within 3 arcsec): 95 galaxies
 
+<details> <summary> List of Matched Galaxies and some data </summary> 
+
 | Name       |   Dist_MASSIVE(Mpc) |   K_MASSIVE |   KCORR |   zPhoto_Corr |   Sep(arcsec) |
 |:-----------|--------------------:|------------:|--------:|--------------:|--------------:|
 | NGC 0057   |               76.30 |        8.68 |    8.68 |         0.015 |         0.209 |
@@ -156,7 +158,11 @@
 | NGC 7681   |               96.80 |        9.22 |    9.22 |         0.015 |         0.585 |
 
 
+</details> 
+
 ##### Unmatched GALAXIES (no match within 3 arcsec): 20 galaxies
+
+<details> <summary> Umatched galaxies </summary> 
 
 | Name     |   Distance(Mpc) |   K_apparent |    M_K |   Nearest_Sep(arcsec) |   N_Sources_0.1deg |
 |:---------|----------------:|-------------:|-------:|----------------------:|-------------------:|
@@ -180,6 +186,8 @@
 | NGC 6482 |           61.40 |         8.37 | -25.60 |                79.043 |                 21 |
 | NGC 7426 |           80.00 |         8.82 | -25.74 |                73.376 |                  8 |
 | NGC 7436 |          106.60 |         9.01 | -26.16 |                89.808 |                 21 |
+
+</details>
 
 * One interesting thing about the MASSIVE vs. zPhoto_Corr distances -- it seems like the distances in the MASSIVE Survey paper are generally larger than the distance inferred from the redshifts:
 
