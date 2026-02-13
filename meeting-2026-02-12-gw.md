@@ -56,9 +56,9 @@
 * I've also briefly looked at some of the measurements of the MASSIVE galaxies vs. the rest of the sample; aside from being very close and very bright, it't not obvious that there is anything else special about these galaxies. Sure, there are relatively few galaxies that have similar parameters, but MASSIVE galaxies are already "rare," so the variation we do see is unsurprising to me:
 	* This plot is a simple set of histograms showing some of the MASSIVE galaxy data vs. the rest of the distribtuions. Note that I am not techncially doing anything with the W2 obs --> rest frame conversion, so these panels are identical to one another.
 	
-|MASSIVE|
-|---|
-|[[images/260212/photometric_distributions_comparison_extended.png]]
+|MASSIVE|Split into 2MPZ and WSCOS|
+|---|---|
+|[[images/260212/photometric_distributions_comparison_extended.png]]|[[images/260212/photometric_distributions_comparison_extended_split.png]]|
 
 
 #### Missing MASSIVE Galaxy Follow Ups
