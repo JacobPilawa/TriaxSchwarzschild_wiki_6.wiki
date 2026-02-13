@@ -26,7 +26,7 @@
 	
 |Jarrett+23|
 |---|
-|[[images/260212/W1.png]]|
+|[[images/260212/w1.png]]|
 
 
 * These seem to be consistent with the plots we saw in the meeting, showing that the magntiudes are in fact getting fainter after applying the k-corrections:
