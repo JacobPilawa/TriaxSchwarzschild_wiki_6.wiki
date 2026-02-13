@@ -439,4 +439,12 @@
 
 </details>
 
+#### Additional K-Band K-Correction Diagnostics
+
+* There are two k-corrections listed in the Bell+03 paper. I've added these versions to our comparison of other K-band k-corrections from the literature:
+
+|K-Corrections for K-band|
+|---|
+|[[images/260212/k_correction_comparison_new.png]]|
+
 ---
