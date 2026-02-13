@@ -48,10 +48,10 @@
 * I've also looked a bit closer at the subset of MASSIVE galaxies. First, I've added the MASSIVE galaxies to the "k-corrected vs. non-k-corrected" plots. I've included the versions we have been staring at below, along with a second row that "zooms in" to the z=0.05 region to look at the MASSIVE galaxies.
 
 
-| Nothing K-Corrected | Everything K-Corrected | WISE Only K-Corrected | K-band Only K-Corrected |
-|---------------------|------------------------|------------------------|-------------------------|
-| [[images/260212/corrected_redshift_mass_diff_nothing.png]] | [[images/260212/corrected_redshift_mass_diff_everything.png]] | [[images/260212/corrected_redshift_mass_diff_WISEonly.png]] | [[images/260212/corrected_redshift_mass_diff_Konly.png]] |
-| [[images/260212/corrected_redshift_mass_diff_nothing_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_everything_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_WISEonly_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_Konly_with_massive.png]] |
+|Case| Nothing K-Corrected | Everything K-Corrected | WISE Only K-Corrected | K-band Only K-Corrected |
+|---|---------------------|------------------------|------------------------|-------------------------|
+|Same as last time| [[images/260212/corrected_redshift_mass_diff_nothing.png]] | [[images/260212/corrected_redshift_mass_diff_everything.png]] | [[images/260212/corrected_redshift_mass_diff_WISEonly.png]] | [[images/260212/corrected_redshift_mass_diff_Konly.png]] |
+|Zoomed to highlight MASSIVE | [[images/260212/corrected_redshift_mass_diff_nothing_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_everything_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_WISEonly_with_massive.png]] | [[images/260212/corrected_redshift_mass_diff_Konly_with_massive.png]] |
 
 * I've also briefly looked at some of the measurements of the MASSIVE galaxies vs. the rest of the sample; aside from being very close and very bright, it't not obvious that there is anything else special about these galaxies. Sure, there are relatively few galaxies that have similar parameters, but MASSIVE galaxies are already "rare," so the variation we do see is unsurprising to me:
 	* This plot is a simple set of histograms showing some of the MASSIVE galaxy data vs. the rest of the distribtuions. Note that I am not techncially doing anything with the W2 obs --> rest frame conversion, so these panels are identical to one another.
