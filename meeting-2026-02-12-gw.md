@@ -82,6 +82,9 @@
 	* In the 2MPZ paper, they say that they only consider sources with meanClass=1 (galaxies), and sources which have all quality flags less than 2048 ("no strong warnings, nor severe defects, Hambly et al. 2001b"). The issue is that the I-band data has a ton of quality errors. There are only 2 rows for which the I-band data is good, and for those two rows, there are problems with the other photometric bands. So there are no valid sources for NGC 410, and thus this doesn't get passed into 2MPZ due to the lack of I-band coverage.
 	* I suspect this is true for the other MASSIVE galaxies, but it's a bit clunky to check the data in this way (since the SUPERCOMSOS data is basically a scan of photographic plates containg 1.9 billion sources).
 	
+* So what do we do? 
+	* Maybe it'd be helpful for me to make some plots look at 2MRS vs. 2MPZ vs. WISExSCOS? And I can try to find the sources that are in 2MRS but not in 2MPZ (since we only need W1 and W2 plus a redshift). I suppose I would need to find the corresponding W1 and W2 measurements from the AllWISE catalog, but in theory that should be possible?
+	
 <details> <summary> Query Results for NGC 410 -- No valid I-band data </summary> 
 
 
