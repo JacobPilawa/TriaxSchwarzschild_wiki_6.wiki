@@ -29,9 +29,9 @@
 
 * Coming soon! I quickly made a version which looked at the Cluver+14 only panel, which looks like:
 
-|Cluver+14 Linear Version|
-|---|
-|[[images/260217/linear_corrected_single_panel.png]]|
+|Cluver+14 Linear Version|Cluver+14 Clipped Linear Correction|
+|---|---|
+|[[images/260217/linear_corrected_single_panel.png]]|[[images/260217/linear_corrected_single_panel_2.png]]|
 
 #### Cubic Version
 
