@@ -12,3 +12,18 @@
 |---|---|---|---|
 |[[images/260217/mass_vs_massdiff_nothing.png]]|[[images/260217/mass_vs_massdiff_everything.png]]|[[images/260217/mass_vs_massdiff_WISEonly.png]]|[[images/260217/mass_vs_massdiff_Konly.png]]|
 
+* I've also created versions of some of the plots we've seen before but comparing a larger set of the masses all against one another
+
+|Everything K Corrected|Nothing K-Corrected|WISE Only|K-Band Only|
+|---|---|---|---|
+|[[images/260217/corner_mass_comparison_everything.png]]|[[images/260217/corner_mass_comparison_nothing.png]]|[[images/260217/corner_mass_comparison_WISEonly.png]]|[[images/260217/corner_mass_comparison_Konly.png]]|
+|[[images/260217/diff_vs_redshift_everything.png]]|[[images/260217/diff_vs_redshift_nothing.png]]|[[images/260217/diff_vs_redshift_WISEonly.png]]|[[images/260217/diff_vs_redshift_Konly.png]]|
+
+
+---
+
+
+
+
+
+
