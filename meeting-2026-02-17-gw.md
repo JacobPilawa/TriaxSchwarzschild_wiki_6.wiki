@@ -37,13 +37,13 @@
 
 * Running out of time before the meeting, but I had tried a version where I fit a cubic to this data and corrected it. Likely 
 
-|Plot|
-|---|
-|[[images/260217/redshift_vs_massdiff_nothing.png]]|
-|[[images/260217/redshift_vs_massdiff_nothing_with_fit.png]]|
-|[[images/260217/mass_vs_massdiff_nothing_with_fit.png]]|
-|[[images/260217/redshift_vs_massdiff_nothing_corrected.png]]|
-|[[images/260217/mass_vs_massdiff_nothing_corrected.png]]|
+|Case|Plot|
+|---|---|
+|Original vs. z|[[images/260217/redshift_vs_massdiff_nothing.png]]|
+|Original vs. z with fit|[[images/260217/redshift_vs_massdiff_nothing_with_fit.png]]|
+|Original vs. M* with fit|[[images/260217/mass_vs_massdiff_nothing_with_fit.png]]|
+|Corrected vs. z |[[images/260217/redshift_vs_massdiff_nothing_corrected.png]]|
+|Corrected vs. M* |[[images/260217/mass_vs_massdiff_nothing_corrected.png]]|
 
 
 ---
