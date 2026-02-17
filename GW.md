@@ -1,6 +1,6 @@
 ## GW Catalog Work Home Page
 
-
+- [[meeting 2026 02 17 gw]]: Diagnostics Plots as we begin to write up the paper
 - [[meeting 2026 02 12 gw]]: Additional K-Correction Sanity Checks and MASSIVE Galaxy Investigation
 - [[meeting 2026 02 09 gw]]: W1/W2 K-Correction Sanity Checks; K-Band K-Corrections; Matching with MASSIVE Galaxies
 - [[meeting 2026 02 02 gw]]: Trying to understand the K-band vs. W1/W2 offset
