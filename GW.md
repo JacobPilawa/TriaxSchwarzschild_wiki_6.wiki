@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2026 02 23 gw]]: Draft Production Plots for the Paper
 - [[meeting 2026 02 18 gw]]: Mass Difference Dependence on both Z and M*
 - [[meeting 2026 02 17 gw]]: Diagnostics Plots as we begin to write up the paper
 - [[meeting 2026 02 12 gw]]: Additional K-Correction Sanity Checks and MASSIVE Galaxy Investigation
