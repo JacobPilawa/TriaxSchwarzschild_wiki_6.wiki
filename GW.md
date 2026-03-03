@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2026 03 03 gw]]: A few diagnostics plots for the meeting
 - [[meeting 2026 02 23 gw]]: Draft Production Plots for the Paper
 - [[meeting 2026 02 18 gw]]: Mass Difference Dependence on both Z and M*
 - [[meeting 2026 02 17 gw]]: Diagnostics Plots as we begin to write up the paper
