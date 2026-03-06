@@ -86,8 +86,26 @@
 
 |Posteriors|GSMF Samples|
 |---|---|
-|||
+|[[images/260306/260306_10k_test_posterior.png]]|[[images/260306/260306_10k_test_gsmf.png]]|
 
+* Here's a case where I run the "fiducial" test with 1000 galaxies, but boost all the masses by 1 dex. Just trying to see how the masses manifest, and if in fact correcting the masses to be consitent with LM24 will move anything around.
+
+|Posteriors|GSMF Samples|
+|---|---|
+|[[images/260306/260306_1k_mass_boosted_1_dex_posterior.png]]|[[images/260306/260306_1k_mass_boosted_1_dex_gsmf.png]]|
+
+* I've also tried boosting by 1dex and relaxing the Leja constraint in the likelihood:
+
+|Posteriors|GSMF Samples|
+|---|---|
+|[[images/260306/260306_1k_mass_boosted_1_dex_no_leja_posterior.png]]|[[images/260306/260306_1k_mass_boosted_1_dex_no_leja_gsmf.png]]|
+
+* Perhaps most interesting, I've played around iteratively with the prior ranges and can start to get several of the parameters to converge, albeit to pretty non-sense values:
+	* I've been trying to improve this further by playing with the prior for the uncoverged parameters, but dynesty's sampling has gotten extremely slow. Trying to improve this currently.
+
+|Posteriors|GSMF Samples|
+|---|---|
+|[[images/260306/260306_playing_with_prior_posterior.png]]|[[images/260306/260306_playing_with_prior_gsmf.png]]|
 
 
 
