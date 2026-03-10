@@ -46,5 +46,13 @@
 |1k, ALL z, no leja, mstar >1e10|[[images/260310/260310_1k_no_leja_per_dex_mstar_greater_than_10_posterior.png]]|[[images/260310/260310_1k_no_leja_per_dex_mstar_greater_than_10_gsmf.png]]|
 |1k, ALL z, no leja, mstar >1e10, adjusted prior|[[images/260310/260310_1k_no_leja_per_dex_mstar_greater_than_10_adjusted_prior_posterior.png]]|[[images/260310/260310_1k_no_leja_per_dex_mstar_greater_than_10_adjusted_prior_gsmf.png]]|
 
+* The best result I have so far (just prior to the meeting as I play around) uses:
+	* z < 0.05, Mstar > 1e10
+	* No leja constraint
+	* 1000 galaxies sampled
+	* For now I've added a fixed 0.5 dex mass (doing some additional testing)
 
+|Case|Posteriors|GSMF Samples|
+|---|---|---|
+|Best|[[images/260310/260310_1k_low_z_no_leja_per_dex_mstar_greater_than_10_adjusted_prior_TAKE2_WITH_MASS_ADJUSTMENT_posterior.png]]|[[images/260310/260310_1k_low_z_no_leja_per_dex_mstar_greater_than_10_adjusted_prior_TAKE2_WITH_MASS_ADJUSTMENT_gsmf_TEST_TEST_TEST.png]]|
 
