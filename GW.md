@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2026 03 11 gw]]: GSMF Fitting Progress, and Starting the full continuity model from Leja+20
 - [[meeting 2026 03 10 gw]]: Diagnostics plots for Cluver vs. LM24; Additional Followups on GSMF Fitting
 - [[meeting 2026 03 06 gw]]: GPR fit to Delta M vs. Mcluver, Additional GSMF (Leja-style) diagnostics
 - [[meeting 2026 03 03 gw]]: A few diagnostics plots for the meeting
