@@ -104,7 +104,7 @@
 |---|---|
 |[[images/260311/260311_fiducial_single_schechter_fit_case_I_posterior.png]]|[[images/260311/260311_fiducial_single_schechter_fit_case_I_gsmf.png]]|
 
-#### Trying a "faux-continuous" version 
+#### Trying a "faux-continuous" version/"shelled" version
 
 * Given some of the results above, I wanted to try one quick test where I bin the catalog by redshift, and run the GSMF fitter on each redshift shell. This is similar in spirit to the Leja approach, but the Leja approach bakes in the parameter evolution into their fitter. Here, we're just doing this discretely as a rough approximation:
 
@@ -128,4 +128,69 @@
 	* logMstar(z) = logMstar_0 + beta_M * z
 	* alpha(z) = alpha_0 + beta_alpha * z
 
-* Results coming soon! I found a small bug shortly after posting this.
+* The results are plotted here, and I'm still trying to make sense of them. Though I'm not sure it's worth spending too much time on this particular part since Leja advocates for a quadratic model. At the least, I am able to obtain somewhat Gaussian parameters, and the results are not orders of magntiude off. 
+	* Though it is a bit strange the this model seems to favor more massive galaxies at higher redshift, but this might just be since we're not using the corrected mass? But my gut tells me that "correcting" the mass will make it go in the wrong direction, since we'll end up raising the mass on the highest redshift galaxies.
+	* Maybe another issue is the incorporation of completeness? Currently not doing anything on that front, but likely need to be.
+	
+
+|GSMFs|Posterior Evolution|Cornerplots|
+|---|---|---|
+|[[images/260311/260311_evolved_single_schechter_bugfix_evolution_bands_with_leja.png]]|[[images/260311/260311_evolved_single_schechter_bugfix_evolution_params.png]]|[[images/260311/260311_evolved_single_schechter_bugfix_corner.png]]|
+
+
+### Quadratic Redshift Evolution
+
+* Leja adopts a quadratic model for the parameter evolution rather than a linear model, so I tried to extend the results above to a full 9-parameter model.
+
+#### Fiducial Case
+
+* After adding the additional parameters for the quadratic model, I ran a "fiducial" test and obtained the following results:
+	* Note that some of the choices I made are:
+		* prior_ranges:
+			* 'c_phi':     [-6.0, -1.0],   # normalization at z=0
+			* 'b_phi':     [-10.0, 10.0], # linear evolution of normalization
+			* 'a_phi':     [-20.0, 20.0], # quadratic evolution of normalization
+			* 'c_M':       [8.0, 12.0],   # characteristic mass at z=0
+			* 'b_M':       [-10.0, 10.0], # linear evolution of characteristic mass
+			* 'a_M':       [-20.0, 20.0], # quadratic evolution of characteristic mass
+			* 'c_alpha':   [-5.0, 5.0],   # low-mass slope at z=0
+			* 'b_alpha':   [-10.0, 10.0], # linear evolution of slope
+			* 'a_alpha':   [-20.0, 20.0]  # quadratic evolution of slope
+		* No mass cuts, no redshift cuts
+		* No Leja constraint imposed
+		* Sampling 5000 random galaxies from the full catalog
+	
+	
+|GSMFs|Posterior Evolution|Cornerplots|
+|---|---|---|
+|[[images/260311/260312_quadratic_case_fiducial_evolution_bands.png]]|[[images/260311/260312_quadratic_case_fiducial_evolution_params.png]]|[[images/260311/260312_quadratic_case_fiducial_corner.png]]|
+
+
+#### Wider priors
+
+* The above test didn't resolve some of the posterior distributions, so I widened the priors a bit. This leads to a seemingly legit-looking model!
+
+|GSMFs|Posterior Evolution|Cornerplots|
+|---|---|---|
+|[[images/260311/260312_quadratic_case_even_wider_priors_evolution_bands.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_corner.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_evolution_params.png]]|
+
+
+#### Trying to run with a large sample of galaxies
+
+* I was curious if our results depended strongly on the number of galaxies sampled. Whereas the above test used 5000 galaxies, I upped this number to 100k galaxies without any other cuts. Dynesty ended up running for ~1.25 hours, but gave reasonable outputs still!
+
+
+|GSMFs|Posterior Evolution|Cornerplots|
+|---|---|---|
+|[[images/260311/260312_quadratic_case_even_wider_priors_100k_samples_evolution_bands.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_100k_samples_evolution_params.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_100k_samples_corner.png]]|
+
+
+#### Trying to understand "shelled" GSMF vs. Leja quadratic model GSMF
+
+* One of the intersting things from the above tests -- it seems like the z=0 Leja+2020 quadratic model gives a substantially different GSMF (and parameters) than the version where I simply feed in all the low redshift data from a "shell." I dont quite know why this is, and I this section of the page is my attempt at understanding that. 
+	* Note that the same is true in the linear model case, so I suspect there's either a bug or a limitation of our current setup.
+	
+|Parameter Evolution|GSMF Comparisons|
+|---|---|
+|[[images/260311/all_shells_0_7_vs_quadratic.png]]|[[images/260311/gsmf_grid_shells_0_to_7.png]]|
+
