@@ -219,5 +219,10 @@
 | Posteriors | [[images/260313/shell_0_z0.00_to_0.05_posterior.png]] | [[images/260313/shell_1_z0.05_to_0.10_posterior.png]] | [[images/260313/shell_2_z0.10_to_0.15_posterior.png]] | [[images/260313/shell_3_z0.15_to_0.20_posterior.png]] | [[images/260313/shell_4_z0.20_to_0.25_posterior.png]] | [[images/260313/shell_5_z0.25_to_0.30_posterior.png]] | [[images/260313/shell_6_z0.30_to_0.35_posterior.png]] | [[images/260313/shell_7_z0.35_to_0.40_posterior.png]] | [[images/260313/shell_8_z0.40_to_0.45_posterior.png]] | [[images/260313/shell_9_z0.45_to_0.50_posterior.png]] | [[images/260313/shell_10_z0.50_to_0.55_posterior.png]] | [[images/260313/shell_11_z0.55_to_0.60_posterior.png]] |
 | GSMF Samples | [[images/260313/shell_0_z0.00_to_0.05_gsmf.png]] | [[images/260313/shell_1_z0.05_to_0.10_gsmf.png]] | [[images/260313/shell_2_z0.10_to_0.15_gsmf.png]] | [[images/260313/shell_3_z0.15_to_0.20_gsmf.png]] | [[images/260313/shell_4_z0.20_to_0.25_gsmf.png]] | [[images/260313/shell_5_z0.25_to_0.30_gsmf.png]] | [[images/260313/shell_6_z0.30_to_0.35_gsmf.png]] | [[images/260313/shell_7_z0.35_to_0.40_gsmf.png]] | [[images/260313/shell_8_z0.40_to_0.45_gsmf.png]] | [[images/260313/shell_9_z0.45_to_0.50_gsmf.png]] | [[images/260313/shell_10_z0.50_to_0.55_gsmf.png]] | [[images/260313/shell_11_z0.55_to_0.60_gsmf.png]] |
 
+* And we can also look at the parameter evolution as a function of redshift from the 5 different jackknives:
+
+|Param Evolution (Jackknives)|
+|---|
+|[[images/260313/parameter_evolution.png]]|
 
 --- 
