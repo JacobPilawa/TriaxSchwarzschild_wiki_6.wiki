@@ -5,6 +5,18 @@
 
 ## Diagnostics
 
+### Single Schecter Fits
+
+* The following cases in this section are various attempts at fitting the GSMF with a single schecter fit. In broad terms, these tests went over quite well! In fact, we're able to quite nicely reproduce the z=0 mass function down to about 1e10 solar masses.
+	* The results seem relatively insensitive to the exact sampling of galaxies I choose.
+	* I also tried a "faux-continuous" approximation of the Leja prescription, where I fit for the GSMF as a function of redshift by simply dividing up the data into bins. 
+	
+* After getting a handle on the z=0, discrete GSMF calculations, I tried to move more in the direction of Leja's approach. 
+	* In this case, we don't fit for the parameters of the GSMF, but we allow the parameters of the GSMF to vary (I have a linear and a quadratic model below), and we fit for the coefficients of the evolution (as well as the z=0 parameters).
+	* The linear model shouldn't be taken as anything more than a proof of concept, but I do have a bunch of tests for the quadratic case. 
+	* What's really encouraging is that the results from the quadratic model seem to be generally in agreement with the "shelled approach", despite being totally different methods/data being used. 
+		* Note that as we get to very high redshift (z~0.3 or above), we start to get badly affected by incompleteness and the mass correction. I'm still trying to understand how we might do this better. 
+
 #### Fiducial Case (Case A)
 
 * I started by swapping out the double schechter for a single schechter, and have the following choices in the GSMF fitting:
@@ -104,7 +116,7 @@
 |---|---|
 |[[images/260311/260311_fiducial_single_schechter_fit_case_I_posterior.png]]|[[images/260311/260311_fiducial_single_schechter_fit_case_I_gsmf.png]]|
 
-#### Trying a "faux-continuous" version/"shelled" version
+### Trying a "faux-continuous" version/"shelled" version
 
 * Given some of the results above, I wanted to try one quick test where I bin the catalog by redshift, and run the GSMF fitter on each redshift shell. This is similar in spirit to the Leja approach, but the Leja approach bakes in the parameter evolution into their fitter. Here, we're just doing this discretely as a rough approximation:
 
@@ -120,7 +132,7 @@
 |[[images/260311/gsmf_master_comparison.png]]|[[images/260311/parameter_evolution.png]]|
 
 
-### Trying to bake in the redshift evolution
+### Trying to bake in the redshift evolution (Leja+20)
 
 * Up to now, it's my understanding on the code that I am essentially doing a single-redshift version of the full Leja prescription, and I should instead parametrize logphi/logMstar/alpha as a function of redshift, and fit for the coefficients of this evolution.
 * As a first pass, I attempted to do this assuming linear evolution of the parameters as a function of redshift, giving six parameters to fit.
@@ -175,7 +187,7 @@
 |[[images/260311/260312_quadratic_case_even_wider_priors_evolution_bands.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_corner.png]]|[[images/260311/260312_quadratic_case_even_wider_priors_evolution_params.png]]|
 
 
-#### Trying to run with a large sample of galaxies
+#### Trying to run with a large sample of ~100k galaxies
 
 * I was curious if our results depended strongly on the number of galaxies sampled. Whereas the above test used 5000 galaxies, I upped this number to 100k galaxies without any other cuts. Dynesty ended up running for ~1.25 hours, but gave reasonable outputs still!
 
@@ -194,3 +206,18 @@
 |---|---|
 |[[images/260311/all_shells_0_7_vs_quadratic.png]]|[[images/260311/gsmf_grid_shells_0_to_7.png]]|
 
+
+## Jackknife Testing
+
+* One question I had -- throughout all the tests above, I am selecting a very small sample of the full catalog of ~20M galaxies, so how much do our results depend on which set of galaxies I use to "fit" the model? 
+	* To test this, I ran the same "shelled" test as above (I plan to do this in the Leja+20 quadratic case, too), and selected 5 different sets of 1000 galaxies, computing posteriors on the parameters. 
+
+* It seems like there is very little sampling sensitivty here! The resulting GSMFs and parameters (especially for the lowest ~4 redshift "shells" are in very nice agreement). As mentioned above however, this breaks down at higher redshift when we have many fewer galaxies to select from. Still working on how we might approach this part of the parameter space. 
+
+| plot | z=(0,0.05) | z=(0.05,0.1) | z=(0.1,0.15) | z=(0.15,0.2) | z=(0.2,0.25) | z=(0.25,0.3) | z=(0.3,0.35) | z=(0.35,0.4) | z=(0.4,0.45) | z=(0.45,0.5) | z=(0.5,0.55) | z=(0.55,0.6) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Posteriors | [[images/260313/shell_0_z0.00_to_0.05_posterior.png]] | [[images/260313/shell_1_z0.05_to_0.10_posterior.png]] | [[images/260313/shell_2_z0.10_to_0.15_posterior.png]] | [[images/260313/shell_3_z0.15_to_0.20_posterior.png]] | [[images/260313/shell_4_z0.20_to_0.25_posterior.png]] | [[images/260313/shell_5_z0.25_to_0.30_posterior.png]] | [[images/260313/shell_6_z0.30_to_0.35_posterior.png]] | [[images/260313/shell_7_z0.35_to_0.40_posterior.png]] | [[images/260313/shell_8_z0.40_to_0.45_posterior.png]] | [[images/260313/shell_9_z0.45_to_0.50_posterior.png]] | [[images/260313/shell_10_z0.50_to_0.55_posterior.png]] | [[images/260313/shell_11_z0.55_to_0.60_posterior.png]] |
+| GSMF Samples | [[images/260313/shell_0_z0.00_to_0.05_gsmf.png]] | [[images/260313/shell_1_z0.05_to_0.10_gsmf.png]] | [[images/260313/shell_2_z0.10_to_0.15_gsmf.png]] | [[images/260313/shell_3_z0.15_to_0.20_gsmf.png]] | [[images/260313/shell_4_z0.20_to_0.25_gsmf.png]] | [[images/260313/shell_5_z0.25_to_0.30_gsmf.png]] | [[images/260313/shell_6_z0.30_to_0.35_gsmf.png]] | [[images/260313/shell_7_z0.35_to_0.40_gsmf.png]] | [[images/260313/shell_8_z0.40_to_0.45_gsmf.png]] | [[images/260313/shell_9_z0.45_to_0.50_gsmf.png]] | [[images/260313/shell_10_z0.50_to_0.55_gsmf.png]] | [[images/260313/shell_11_z0.55_to_0.60_gsmf.png]] |
+
+
+--- 
