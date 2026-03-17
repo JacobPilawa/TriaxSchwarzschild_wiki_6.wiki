@@ -225,4 +225,16 @@
 |---|
 |[[images/260313/parameter_evolution.png]]|
 
+## Some sanity checks
+
+* I wanted to return to some of the "raw data" to ensure that the plots above make sense. Here's a variety of diagnostic plots that tell a more complete story of the GSMFs above:
+
+
+|Mass Histogram|Mass Histogram with Shells|M vs. z| M vs. z in panels|All CDF|CDF in Panels|
+|---|---|---|---|---|---|
+|[[images/260317/plot1_mass_histogram.png]]|[[images/260317/plot2_mass_histogram_with_shells.png]]|[[images/260317/plot3a_2d_histogram_full.png]]|[[images/260317/plot3b_2d_histogram_shells.png]]|[[images/260317/plot4c_cumulative_all_shells.png]]|[[images/260317/plot4e_cumulative_by_survey_panels.png]]|
+
+
+
+
 --- 
