@@ -16,6 +16,29 @@
 	* The linear model shouldn't be taken as anything more than a proof of concept, but I do have a bunch of tests for the quadratic case. 
 	* What's really encouraging is that the results from the quadratic model seem to be generally in agreement with the "shelled approach", despite being totally different methods/data being used. 
 		* Note that as we get to very high redshift (z~0.3 or above), we start to get badly affected by incompleteness and the mass correction. I'm still trying to understand how we might do this better. 
+		
+		
+## Case Reference
+
+| Case / Section | What it tests |
+|---|---|
+| A | Fiducial single Schechter fit (z<0.05, log(Mstar)>10, 1000 samples) |
+| B | Same as A but with a wider prior on logphi ([-6, -1]) |
+| C | Same as B but with a lower mass limit of 1e9 Msun |
+| D | Same as C but with 10,000 samples instead of 1,000 |
+| E | Back to 1,000 samples and log(Mstar)>10, but wider redshift range (z<0.1) |
+| F | Same as E but with lower mass limit of 1e9 Msun |
+| G | Full catalog, no mass or redshift cuts, 5,000 samples |
+| H | Intermediate redshift shell (z=0.18–0.22), log(Mstar)>9, 1,000 samples |
+| I | Low redshift (z<0.05), no stellar mass restriction |
+| Faux-continuous / Shelled | Bins catalog by redshift and fits GSMF independently per shell; discrete approximation of Leja-style parameter evolution |
+| Linear redshift evolution | Parametrizes logphi, logMstar, alpha as linear functions of z; fits 6 coefficients across the full catalog |
+| Quadratic redshift evolution (fiducial) | Extends linear model to quadratic (9 parameters), no mass/redshift cuts, 5,000 samples, no Leja constraint |
+| Quadratic redshift evolution (wider priors) | Same as quadratic fiducial but with wider priors to resolve unsampled posteriors |
+| Quadratic redshift evolution (~100k galaxies) | Same as wider priors but with ~100k galaxies to test sensitivity to sample size |
+| Shelled vs. Leja quadratic comparison | Compares GSMF and parameters from the shelled approach vs. the quadratic Leja model to understand discrepancies |
+| Jackknife testing | Runs the shelled approach 5 times with different random samples of 1,000 galaxies to test sensitivity to galaxy selection |
+
 
 #### Fiducial Case (Case A)
 
