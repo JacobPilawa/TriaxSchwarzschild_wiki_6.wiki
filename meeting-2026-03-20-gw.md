@@ -397,7 +397,7 @@
 
 |Joint_Mass - Cluver14 vs. redshift|Joint_Mass - Cluver14 vs. redshift Zoomed|
 |---|---|
-|[[images/260320260318_joint_diff_vs_redshift.png]]|[[images/260320260318_joint_diff_vs_redshift_zoomed.png]]|
+|[[images/260320/260318_joint_diff_vs_redshift.png]]|[[images/260320/260318_joint_diff_vs_redshift_zoomed.png]]|
 
 | Case | 4 Panel, Binned Colors | 4 Panel, Continuous Colors | Single Panel, Binned Colors | Single Panel, Continuous Colors |
 |------|--------|--------|--------|--------|
