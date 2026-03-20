@@ -431,17 +431,26 @@
 
 ### 1d GPR
 
+<details> <summary> Diagnostics hidden so that the page will load </summary> 
+
 | Case | Single Panel: 1D GP | Single Panel: 1D GP Corrected | Single Panel: 1D GP (fit to low-z only) | 4 Panel: 1D GP | 4 Panel: 1D GP Corrected | 4 Panel: 1D GP (panel-1 xmin=5) | 4 Panel: 1D GP Corrected (panel-1 xmin=5) |
 |------|------|------|------|------|------|------|------|
 | Cluver14 vs. LM24-Cluver14 | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_single_1d_gpr.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_single_1d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_single_1d_gpr_fit_lowzonly.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_1d_gpr.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_1d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_1d_gpr_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_1d_gpr_corrected_lowzxmin5.png]] |
 | Cluver14 vs. Joint-Cluver14 | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_single_1d_gpr.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_single_1d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_single_1d_gpr_fit_lowzonly.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_1d_gpr.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_1d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_1d_gpr_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_1d_gpr_corrected_lowzxmin5.png]] |
 
+</details> 
+
 ### 2d GPR
+
+<details> <summary> Diagnostics hidden so that the page will load </summary> 
+
 
 | Case | Single Panel: 2D GP Projection | Single Panel: 2D GP Corrected | 4 Panel: 2D GP Projection (@ panel mid-z) | 4 Panel: 2D GP Corrected | 4 Panel: 2D GP Projection (panel-1 xmin=5) | 4 Panel: 2D GP Corrected (panel-1 xmin=5) | 2D Surface Diagnostics |
 |------|------|------|------|------|------|------|------|
 | Cluver14 vs. LM24-Cluver14 | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_single_2d_gpr_projection.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_single_2d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_2d_gpr_projection.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_2d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_2d_gpr_projection_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_zbins_2d_gpr_corrected_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_mass_residuals_cluver14_x_2d_surface_diagnostics.png]] |
 | Cluver14 vs. Joint-Cluver14 | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_single_2d_gpr_projection.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_single_2d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_2d_gpr_projection.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_2d_gpr_corrected.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_2d_gpr_projection_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_zbins_2d_gpr_corrected_lowzxmin5.png]] | [[images/260320/gpr_revised/260320_joint_residuals_cluver14_x_2d_surface_diagnostics.png]] |
+
+</details> 
 
 
 
