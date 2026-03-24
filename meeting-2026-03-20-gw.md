@@ -481,3 +481,4 @@
 		* Note that they also see the weird W1 and W2 behavior we saw with the DESI surveys in the past.
 		
 * Given the above, I'm not exactly sure what we can do here. One option is to take the full catalogs and compare some of the mass estimations that have come out since then (Jarrett+23 with their K-Corrections, the J23 mass prescription, the C14 mass prescription with proper colors). But other than that I'm worried that my work has effectively become useless.
+	* Maybe there's some added value we can provide to the REGALADE catalog? Comaprisons with K-band? Trying a variety of other mass estimates? 
