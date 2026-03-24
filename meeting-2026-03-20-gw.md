@@ -473,4 +473,11 @@
 
 
 
+### Existing Catalogs
 
+* After Polina had emailed us at the end of last week, I dug into the paper she sent + a few others, and think that most of what we're doing here might have been done already before. In particular, I came across the [Glade+ catalog](https://arxiv.org/abs/2110.06184), and a new follow-up called [REGALADE](https://www.aanda.org/articles/aa/abs/2026/02/aa56896-25/aa56896-25.html) which came out last month:
+	* GLADE+ combines GWGC (Gravitational Wave Galaxy Catalog), HyperLEDA, 2MASS XSC, 2MPZ, WISExSUPERCosmos, and the SDSS quasar catalog from the 16th DR. Assumes a fixed M/L for active and passive galaxies; uses Kettlety+18 K-correction. Net total # of galaxies is ~23 million.
+	* REGALADE is much more extensive, combining ~16 catalogs for ~80 million galaxies. 
+		* Note that they also see the weird W1 and W2 behavior we saw with the DESI surveys in the past.
+		
+* Given the above, I'm not exactly sure what we can do here. One option is to take the full catalogs and compare some of the mass estimations that have come out since then (Jarrett+23 with their K-Corrections, the J23 mass prescription, the C14 mass prescription with proper colors). But other than that I'm worried that my work has effectively become useless.
