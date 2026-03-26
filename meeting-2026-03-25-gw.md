@@ -19,16 +19,16 @@
 
 | Description | Scatter/Hist2D | Contours |
 |-------------|----------------|----------|
-| **Mass Residuals by Redshift - 4 panels** | [[images/260325/lm24_mass/mass_residuals_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_zbins.png]] |
-| **Mass Residuals by Redshift - single panel** | [[images/260325/lm24_mass/mass_residuals_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_single.png]] |
-| **Mass Diff - 4 panels, LM24 x-axis** | [[images/260325/lm24_mass/mass_residuals_lm24_x_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_lm24_x_zbins.png]] |
-| **Mass Diff - single panel, LM24 x-axis** | [[images/260325/lm24_mass/mass_residuals_lm24_x_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_lm24_x_single.png]] |
-| **Mass Diff - 4 panels, Cluver14 x-axis** | [[images/260325/lm24_mass/mass_residuals_cluver14_x_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_cluver14_x_zbins.png]] |
-| **Mass Diff - single panel, Cluver14 x-axis** | [[images/260325/lm24_mass/mass_residuals_cluver14_x_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_cluver14_x_single.png]] |
-| **260305 style - by z** | [[images/260325/lm24_mass/LM24_clipped_by_z.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_by_z.png]] |
-| **260305 style - 4-panel by redshift** | [[images/260325/lm24_mass/LM24_clipped_panel.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_panel.png]] |
-| **260305 style - 4-panel by mass** | [[images/260325/lm24_mass/LM24_clipped_by_mass.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_by_mass.png]] |
-| **260305 style - Cluver14 x-axis 4-panel** | [[images/260325/lm24_mass/Cluver14_clipped_panel.png]] | [[images/260325/lm24_mass_filtered_contour/Cluver14_clipped_panel.png]] |
+| **Mass Residuals by Redshift - 4 panels** | [[images/260325/lm24_mass_filtered/mass_residuals_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_zbins.png]] |
+| **Mass Residuals by Redshift - single panel** | [[images/260325/lm24_mass_filtered/mass_residuals_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_single.png]] |
+| **Mass Diff - 4 panels, LM24 x-axis** | [[images/260325/lm24_mass_filtered/mass_residuals_lm24_x_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_lm24_x_zbins.png]] |
+| **Mass Diff - single panel, LM24 x-axis** | [[images/260325/lm24_mass_filtered/mass_residuals_lm24_x_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_lm24_x_single.png]] |
+| **Mass Diff - 4 panels, Cluver14 x-axis** | [[images/260325/lm24_mass_filtered/mass_residuals_cluver14_x_zbins.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_cluver14_x_zbins.png]] |
+| **Mass Diff - single panel, Cluver14 x-axis** | [[images/260325/lm24_mass_filtered/mass_residuals_cluver14_x_single.png]] | [[images/260325/lm24_mass_filtered_contour/mass_residuals_cluver14_x_single.png]] |
+| **260305 style - by z** | [[images/260325/lm24_mass_filtered/LM24_clipped_by_z.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_by_z.png]] |
+| **260305 style - 4-panel by redshift** | [[images/260325/lm24_mass_filtered/LM24_clipped_panel.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_panel.png]] |
+| **260305 style - 4-panel by mass** | [[images/260325/lm24_mass_filtered/LM24_clipped_by_mass.png]] | [[images/260325/lm24_mass_filtered_contour/LM24_clipped_by_mass.png]] |
+| **260305 style - Cluver14 x-axis 4-panel** | [[images/260325/lm24_mass_filtered/Cluver14_clipped_panel.png]] | [[images/260325/lm24_mass_filtered_contour/Cluver14_clipped_panel.png]] |
 
 ---
 
@@ -53,16 +53,16 @@
 
 | Description | Scatter/Hist2D | Contours |
 |-------------|----------------|----------|
-| **Mass Residuals by Redshift - 4 panels** | [[images/260325/joint_mass/mass_residuals_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_zbins.png]] |
-| **Mass Residuals by Redshift - single panel** | [[images/260325/joint_mass/mass_residuals_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_single.png]] |
-| **Mass Diff - 4 panels, Joint x-axis** | [[images/260325/joint_mass/mass_residuals_lm24_x_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_lm24_x_zbins.png]] |
-| **Mass Diff - single panel, Joint x-axis** | [[images/260325/joint_mass/mass_residuals_lm24_x_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_lm24_x_single.png]] |
-| **Mass Diff - 4 panels, Cluver14 x-axis** | [[images/260325/joint_mass/mass_residuals_cluver14_x_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_cluver14_x_zbins.png]] |
-| **Mass Diff - single panel, Cluver14 x-axis** | [[images/260325/joint_mass/mass_residuals_cluver14_x_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_cluver14_x_single.png]] |
-| **260305 style - by z** | [[images/260325/joint_mass/joint_mass_clipped_by_z.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_by_z.png]] |
-| **260305 style - 4-panel by redshift** | [[images/260325/joint_mass/joint_mass_clipped_panel.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_panel.png]] |
-| **260305 style - 4-panel by mass** | [[images/260325/joint_mass/joint_mass_clipped_by_mass.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_by_mass.png]] |
-| **260305 style - Cluver14 x-axis 4-panel** | [[images/260325/joint_mass/Cluver14_clipped_panel.png]] | [[images/260325/joint_mass_filtered_contour/Cluver14_clipped_panel.png]] |
+| **Mass Residuals by Redshift - 4 panels** | [[images/260325/joint_mass_filtered/mass_residuals_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_zbins.png]] |
+| **Mass Residuals by Redshift - single panel** | [[images/260325/joint_mass_filtered/mass_residuals_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_single.png]] |
+| **Mass Diff - 4 panels, Joint x-axis** | [[images/260325/joint_mass_filtered/mass_residuals_lm24_x_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_lm24_x_zbins.png]] |
+| **Mass Diff - single panel, Joint x-axis** | [[images/260325/joint_mass_filtered/mass_residuals_lm24_x_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_lm24_x_single.png]] |
+| **Mass Diff - 4 panels, Cluver14 x-axis** | [[images/260325/joint_mass_filtered/mass_residuals_cluver14_x_zbins.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_cluver14_x_zbins.png]] |
+| **Mass Diff - single panel, Cluver14 x-axis** | [[images/260325/joint_mass_filtered/mass_residuals_cluver14_x_single.png]] | [[images/260325/joint_mass_filtered_contour/mass_residuals_cluver14_x_single.png]] |
+| **260305 style - by z** | [[images/260325/joint_mass_filtered/joint_mass_clipped_by_z.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_by_z.png]] |
+| **260305 style - 4-panel by redshift** | [[images/260325/joint_mass_filtered/joint_mass_clipped_panel.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_panel.png]] |
+| **260305 style - 4-panel by mass** | [[images/260325/joint_mass_filtered/joint_mass_clipped_by_mass.png]] | [[images/260325/joint_mass_filtered_contour/joint_mass_clipped_by_mass.png]] |
+| **260305 style - Cluver14 x-axis 4-panel** | [[images/260325/joint_mass_filtered/Cluver14_clipped_panel.png]] | [[images/260325/joint_mass_filtered_contour/Cluver14_clipped_panel.png]] |
 
 ---
 
