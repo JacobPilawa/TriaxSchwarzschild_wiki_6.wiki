@@ -1,9 +1,12 @@
 # Context
 
-* A few notes:
+
+
+* A few very brief notes on this bullet:
 	* Applied mass cut to the catalog, retaining only galaxies with Mcluver > 1e8 Msun
 	* Attempting to do orthogonal distance regression instead of OLS -- this seems to better capture the overall trend, rather than being pulled down by a non-uniform density of points.
 	* Added a few plots showing contours rather than scatter points which make the high density regions a bit more clear, I think.
+	* Cleaned up mass difference plot, and have one plot comparing M/L from Kettlety+17 vs. our M/L distribution.
 
 
 ## Updated Mass Comparison Plot
