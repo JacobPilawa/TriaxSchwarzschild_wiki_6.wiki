@@ -10,9 +10,12 @@
 
 * I tried to create a "beautified" version of a plot showing the mass differences for the paper, and think I landed on something nice. Note that this uses the updated K-band joint relation, and the catalog has 1e8 Msun galaxies and lower removed:
 
-|Mass Differences|
-|---|
-|[[images/260325/mass_differences-1.png]]|
+* I also have a non-beautified version of another plot that might be worth showing. In GLADE+, they assume (for passive galaxies) a fixed M/L derived from Kettlety+18. I've created a plot showing our M/L distribution relative to this single value that Kettlety+18 derived.
+	* Note I am excluding the lowest M/L bin from the plot here -- the Cluver routine "clips" W1-W2 color, leading to a hard-edge at low M/L values in this plot. The mean/median doesn't appreciably change, but if I include this population, there's a huge histogram bin at low masses. We can decide what to do about that later:
+
+|Mass Differences|M/L vs. Kettlety+17|
+|---|---|
+|[[images/260325/mass_differences-1.png]]|[[images/260325/ml.png]]|
 
 
 ## Joint K-Band Relation Plot
