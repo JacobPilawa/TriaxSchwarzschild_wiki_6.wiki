@@ -6,6 +6,14 @@
 	* Added a few plots showing contours rather than scatter points which make the high density regions a bit more clear, I think.
 
 
+## Updated Mass Comparison Plot
+
+* I tried to create a "beautified" version of a plot showing the mass differences for the paper, and think I landed on something nice. Note that this uses the updated K-band joint relation, and the catalog has 1e8 Msun galaxies and lower removed:
+
+|Mass Differences|
+|---|
+|[[images/260325/mass_differences-1.png]]|
+
 
 ## Joint K-Band Relation Plot
 
