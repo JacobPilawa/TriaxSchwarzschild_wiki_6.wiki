@@ -133,7 +133,7 @@ K(z) = -(1+(5z)^{(-3/2)})^{(-2/3)} [RVG]
 
 ## Chilingarian Calculator
 
-* In the email exchange was a link to the Chiligarian calculator which we've looked at before on this page: https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2026-01-16-gw
+* In the email exchange was a link to the Chiligarian online calculator which we've sanity checked here: https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2026-01-16-gw
 
 * Here's the screenshot from that page:
 
