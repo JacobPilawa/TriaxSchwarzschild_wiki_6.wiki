@@ -1,5 +1,6 @@
 ## GW Catalog Work Home Page
 
+- [[meeting 2026 04 01 gw]]: K Band K Corrections in Detail
 - [[meeting 2026 03 25 gw]]: 1e8 Msun Mass Filtering, Orthogonal Distance Regression, Contour Plots, and More
 - [[meeting 2026 03 20 gw]]: z<0.01 cut removed, added diagnostics for MASSIVE galaxies, fixed some 1D and 2D GPR fits
 - [[meeting 2026 03 11 gw]]: GSMF Fitting Progress, and Starting the full continuity model from Leja+20
