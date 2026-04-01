@@ -90,7 +90,7 @@ M(z) = m - 5\log_{10}(D_L/10pc) - K(z) + A(z)
 * Note that this is the same convention as used in Hogg+99, just rearranged (equation below is how Hogg+99 has it written):
 
 ```math
-m = M + 5\log_{10}(D_L/10pc + K
+m = M + 5\log_{10}(D_L/10pc) + K
 ```
 
 * They then include a plot of their k-corrections, as well as two K(z) equations (one equation is the version they derive, the other is from Rocca-Volmerange & Guideroni, 1988):
