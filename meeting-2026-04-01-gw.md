@@ -1,10 +1,14 @@
 # Context
 
-* Doing some sanity checks regarding the K-band K-corrections here.
+* Doing some sanity checks regarding the K-band K-corrections here. I think that the most direct answer to "are we implementing the K-corrections correctly" is answered with Equation 3 and Figure 8 from [this paper](https://academic.oup.com/mnras/article/275/1/169/1003917) which explicitly relates the absolute magnitude to the K-correction. I have more information on this in the "Diagnostics" section below.
+
+* I also have the exact equations as they enter my code below, which appear to be consistent with the paper above. 
+
+* I threw together one final "simulation" using a galaxy template too so that we can look at what a real galaxy spectrum looks like at rest vs. redshifted and how that compares to the K-band filter bandpass.
 
 ## Quick information related to email exchange
 
-* One thing I wanted to mention is that I think one of the statements made in the email exchange is incorrect:
+* One thing I wanted to mention is that I think one of the statements in the email exchange is maybe a cause of confusion:
 
 ```
 I think everyone agrees on this definition, where I use C to mean K-correction. 
@@ -14,13 +18,16 @@ m = M + mu + C   or    M = m - mu - C
 And a positive K-correction  (i.e. C >0) means the galaxy appears fainter.
 ```
 
-* We are trying to compute the absolute K-band magnitude M. If the K-correction is positive, the expression for M = m - mu - C means that M becomes more negative, which is brighter. That is to say, if we have a galaxy with m = 15, mu = 40, and C = 0.2, we would get:
+* I'm interpreting things in this way -- we are trying to compute the absolute K-band magnitude M since this how we compute the mass, so we should focus on the right hand equation (effectively fixing m) rather than the left hand equation (effectively fixing M). 
+
+* If the K-correction is positive, the expression for M = m - mu - C means that M becomes more negative, which is intrinsically brighter. That is to say, if we have a galaxy with m = 15, mu = 40, and C = 0.2, we would get:
 	* M = 15 - 40 = -25.0 without a K-correction
 	* M = 15 - 40 - 0.2 = -25.2 WITH the k-correction which makes the absolute magniude brighter.
 
 * If the k-correction is negative, though -- say C=-0.2, we get:
 	* M = 15 - 40 = -25.0 without a K-correction
 	* M = 15 - 40 - (-0.2) = -24.8 WITH a K-correction, which makes the absolute mangnitude fainter.
+	
 	
 ## How it's actually computed in my code
 
