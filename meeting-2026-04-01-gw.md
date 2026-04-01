@@ -1,10 +1,16 @@
 # Context
 
-* Doing some sanity checks regarding the K-band K-corrections here. I think that the most direct answer to "are we implementing the K-corrections correctly" is answered with Equation 3 and Figure 8 from [this paper](https://academic.oup.com/mnras/article/275/1/169/1003917) which explicitly relates the absolute magnitude to the K-correction. I have more information on this in the "Diagnostics" section below.
+* Doing some sanity checks regarding the K-band K-corrections here. I think that the most direct answer to "are we implementing the K-corrections correctly" is answered with Equation 3 and Figure 8 from [this paper](https://academic.oup.com/mnras/article/275/1/169/1003917) which explicitly relates the absolute magnitude to the K-correction. I have more information on this in the "Diagnostics" section below, but the long-story short is that equation 3 says:
+
+```
+M = m - mu - K(z)
+```
+
+* And then their plot of K(z) is negative for z>0, so the absolute magntiudes become more positive (fainter) with the k-correction assuming m and mu are fixed.
 
 * I also have the exact equations as they enter my code below, which appear to be consistent with the paper above. 
 
-* I threw together one final "simulation" using a galaxy template too so that we can look at what a real galaxy spectrum looks like at rest vs. redshifted and how that compares to the K-band filter bandpass.
+* Lastly, I threw together one final "simulation" using a galaxy template too so that we can look at what a real galaxy spectrum looks like at rest vs. redshifted and how that compares to the K-band filter bandpass.
 
 ## Quick information related to email exchange
 
