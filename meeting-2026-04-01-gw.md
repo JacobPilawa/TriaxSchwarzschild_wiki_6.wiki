@@ -87,7 +87,7 @@ kcorrection k band = (raw kband) - kcorrection - DM
 M(z) = m - 5\log_{10}(D_L/10pc) - K(z) + A(z)
 ```
 
-* Note that this is the same convention as used in Hogg+99, just rearranged (equation below is how Hogg+99 has it written):
+* Note that this is the same convention as used in Hogg+99 (the A(z) aperture correction is unique to their analysis, we can ignore it), just rearranged (equation below is how Hogg+99 has it written):
 
 ```math
 m = M + 5\log_{10}(D_L/10pc) + K
