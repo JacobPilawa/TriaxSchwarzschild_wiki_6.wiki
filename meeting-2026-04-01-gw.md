@@ -103,9 +103,9 @@ K(z) = \frac{-2.58z + 6.67z^2 - 5.73z^3 -0.42z^4}{(1 - 2.36z + 3.82z^2 -3.53z^3 
 K(z) = -(1+(5z)^{(-3/2)})^{(-2/3)} [RVG]
 ```
 
-|Plot from Glazebrook+95|Glazebrook+95 vs. Chilingarian and RVG|
-|---|---|
-|[[images/260401/k.png]]|[[images/260401/all_k_corrs.png]]|
+|Plot from Glazebrook+95|Plate from Manucci+01|Glazebrook+95 vs. Chilingarian and RVG|
+|---|---|---|
+|[[images/260401/k.png]]|[[images/260401/man.png]]|[[images/260401/all_k_corrs.png]]|
 
 * This interpretation appears to be consistent with what [Manucci+01](https://ui.adsabs.harvard.edu/abs/2001MNRAS.326..745M/abstract) says as well. They plot K(z) - K(0), and what we're interested in is K(0) [the rest frame K band magnitude]. His plot is negative for all values of z, suggesting that K(z) < K(0). This is a statement about magntiudes, so K(z) is brighter than K(0). That is to say, the rest frame K band should be fainter than the observed K-band. 
 
