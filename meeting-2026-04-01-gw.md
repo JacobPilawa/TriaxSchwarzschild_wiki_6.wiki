@@ -96,11 +96,11 @@ m = M + 5\log_{10}(D_L/10pc + K
 * They then include a plot of their k-corrections, as well as two K(z) equations (one equation is the version they derive, the other is from Rocca-Volmerange & Guideroni, 1988):
 
 ```math
-K(z) = \frac{-2.58z + 6.67z^2 - 5.73z^3 -0.42z^4}{(1 - 2.36z + 3.82z^2 -3.53z^3 + 3.35z^4)} [BC93]
+K(z) = \frac{-2.58z + 6.67z^2 - 5.73z^3 -0.42z^4}{(1 - 2.36z + 3.82z^2 -3.53z^3 + 3.35z^4)} [Glazebrook+95]
 ```
 
 ```math
-K(z) = \frac{-2.58z + 6.67z^2 - 5.73z^3 -0.42z^4}{(1 - 2.36z + 3.82z^2 -3.53z^3 + 3.35z^4)} [BC93]
+K(z) = -(1+(5z)^{(-3/2)})^{(-2/3)} [RVG]
 ```
 
 |Plot from Glazebrook+95|Glazebrook+95 vs. Chilingarian and RVG|
