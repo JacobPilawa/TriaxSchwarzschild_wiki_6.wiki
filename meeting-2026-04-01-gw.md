@@ -118,4 +118,16 @@ K(z) = -(1+(5z)^{(-3/2)})^{(-2/3)} [RVG]
 |[[images/260401/example.png]]|
 
 
+## Chilingarian Calculator
+
+* In the email exchange was a link to the Chiligarian calculator which we've looked at before on this page: https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/meeting-2026-01-16-gw
+
+* Here's the screenshot from that page:
+
+|KCorrection Calculator|
+|---|
+|[[images/260116/kcorr.png]]|
+
+* The Chilingarian calculator that they themselves wrote give negative k-corrections which, when applied using Hogg's equation above (since the K correction term has a negative sign attached when computing absolute magnitude), results in fainter galaxies. 
+
 
