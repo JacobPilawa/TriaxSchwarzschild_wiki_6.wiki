@@ -45,9 +45,14 @@
 2. Turn the z_max into a comoving volume; each galaxy contributes 1/Vmax to its mass bin
 3. Sum 1/vmax in mass bins and divided by bin width
 
-|GSMFs|Histograms|
-|---|---|
-|[[images/260421/gsmf_redshift_bins_with_masslimit_lines.png]]|[[images/260421/logM_histograms_by_zbin_with_masslimit_lines.png]]|
+
+* Note that I have two results here:
+	* When splitting the GSMF into shells and computing 1/vmax, I wasn't sure what to do when the zmax fell outside of the upper resshift slice limit, so I have one case where I count that galaxy to its own z shell, and another where I don't count it. The "no hi-z clipping" appears to agree better with the LM24 result, but I need to look into this a bit more on what's typically done.
+	
+	
+|GSMFs|GSMFs (no hi-z clipping)|Histograms|
+|---|---|---|
+|[[images/260421/gsmf_redshift_bins_with_masslimit_lines.png]]|[[images/260421/gsmf_redshift_bins_with_masslimit_lines.png]]|[[images/260421/logM_histograms_by_zbin_with_masslimit_lines.png]]|
 
 ---
 
