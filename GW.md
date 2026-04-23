@@ -1,6 +1,6 @@
 ## GW Catalog Work Home Page
 
-
+- [[meeting 2026 04 23 gw]]: Corrected Mass 1/Vmax GSMFs, and a few more completeness diagnostics
 - [[meeting 2026 04 21 gw]]: Injection Tests and GSMF Follow Ups
 - [[meeting 2026 04 01 gw]]: K Band K Corrections in Detail
 - [[meeting 2026 03 25 gw]]: 1e8 Msun Mass Filtering, Orthogonal Distance Regression, Contour Plots, and More
