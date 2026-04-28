@@ -61,7 +61,7 @@
 
 * This section uses `Mstar_cluver14_clipped` directly, with no ODR mass correction.
 
-### Completeness Diagnostics
+### Completeness Diagnostics (Raw Masses)
 
 #### How to read the line-based completeness plots (applies to overlay/line plots below)
 
@@ -87,18 +87,20 @@
 |Completeness limits|[[images/260424/original_completeness_limits_overlay_mz.png]]|[[images/260424/original_fine_grid_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/original_fine_grid_completeness_heatmap_forward_model_local_reobserve.png]]|
 |Pozzetti / forward heatmaps|[[images/260424/original_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/original_completeness_heatmap_forward_model_local_reobserve.png]]|[[images/260424/original_completeness_heatmap_vmax_volume_access_fraction.png]]|
 
-### Combined GSMFs Across Redshift Bins
+### Combined GSMFs Across Redshift Bins (Raw Masses)
 
 * The plots below show GSMFs computed from the raw masses in this section (no K-band mass correction).
 * The columns compare no correction, 1/Vmax only, and 1/Vmax plus different completeness assumptions.
+
 |Raw|1/Vmax|1/Vmax + scalar|1/Vmax + Pozzetti|1/Vmax + forward model|
 |---|---|---|---|---|
 |[[images/260424/original_gsmf_all_bins_raw_volume_uncorrected.png]]|[[images/260424/original_gsmf_all_bins_vmax_only.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_survey_completeness.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_pozzetti_cell.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_forward_model.png]]|
 
-### Per-Redshift Results
+### Per-Redshift Results (Raw Masses)
 
 * The plots below show one redshift bin per column for the same raw-mass setup.
 * "Method comparison" overlays all correction choices within each redshift bin; "Mass histogram" shows the underlying mass distributions used for those GSMFs.
+
 |Diagnostic|z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|z=0.3-0.4|
 |---|---|---|---|---|
 |Method comparison GSMF|[[images/260424/original_gsmf_methods_comparison_z0.00_0.10.png]]|[[images/260424/original_gsmf_methods_comparison_z0.10_0.20.png]]|[[images/260424/original_gsmf_methods_comparison_z0.20_0.30.png]]|[[images/260424/original_gsmf_methods_comparison_z0.30_0.40.png]]|
@@ -117,37 +119,36 @@
 |---|---|---|
 |[[images/260424/mass_calibration_wise_vs_joint_odr_fits.png]]|[[images/260424/mass_calibration_corrected_vs_joint_global_odr.png]]|[[images/260424/mass_calibration_corrected_vs_joint_local_odr.png]]|
 
-### Completeness Diagnostics
+### Completeness Diagnostics (Corrected Masses)
 
 |Mass Case|Completeness Limits|Pozzetti Heatmap|Forward Heatmap|Fine Pozzetti Grid|Fine Forward Grid|Accessible Volume Fraction|
 |---|---|---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_completeness_limits_overlay_mz.png]]|[[images/260424/global_odr_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/global_odr_completeness_heatmap_forward_model_local_reobserve.png]]|[[images/260424/global_odr_fine_grid_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/global_odr_fine_grid_completeness_heatmap_forward_model_local_reobserve.png]]|[[images/260424/global_odr_completeness_heatmap_vmax_volume_access_fraction.png]]|
 |Local ODR|[[images/260424/local_odr_completeness_limits_overlay_mz.png]]|[[images/260424/local_odr_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/local_odr_completeness_heatmap_forward_model_local_reobserve.png]]|[[images/260424/local_odr_fine_grid_completeness_heatmap_mass_selection_completeness.png]]|[[images/260424/local_odr_fine_grid_completeness_heatmap_forward_model_local_reobserve.png]]|[[images/260424/local_odr_completeness_heatmap_vmax_volume_access_fraction.png]]|
 
-### Combined GSMFs Across Redshift Bins
+### Combined GSMFs Across Redshift Bins (Corrected Masses)
 
 * The plots below show GSMFs after applying the ODR mass correction for each row (global ODR or local ODR).
 * The columns compare no correction, 1/Vmax only, and 1/Vmax plus different completeness assumptions.
+
 |Mass Case|Raw|1/Vmax|1/Vmax + scalar|1/Vmax + Pozzetti|1/Vmax + forward model|
 |---|---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_gsmf_all_bins_raw_volume_uncorrected.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_only.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_survey_completeness.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_pozzetti_cell.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_forward_model.png]]|
 |Local ODR|[[images/260424/local_odr_gsmf_all_bins_raw_volume_uncorrected.png]]|[[images/260424/local_odr_gsmf_all_bins_vmax_only.png]]|[[images/260424/local_odr_gsmf_all_bins_vmax_plus_survey_completeness.png]]|[[images/260424/local_odr_gsmf_all_bins_vmax_plus_pozzetti_cell.png]]|[[images/260424/local_odr_gsmf_all_bins_vmax_plus_forward_model.png]]|
 
-### Per-Redshift GSMF Method Comparisons
+### Per-Redshift GSMF Method Comparisons (Corrected Masses)
 
 * The plots below show one redshift bin per column for each ODR correction row.
 * Each panel overlays raw, 1/Vmax, and completeness-corrected GSMFs so the impact of each correction can be compared within the same redshift bin.
+
 |Mass Case|z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|z=0.3-0.4|
 |---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_gsmf_methods_comparison_z0.00_0.10.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.10_0.20.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.20_0.30.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.30_0.40.png]]|
 |Local ODR|[[images/260424/local_odr_gsmf_methods_comparison_z0.00_0.10.png]]|[[images/260424/local_odr_gsmf_methods_comparison_z0.10_0.20.png]]|[[images/260424/local_odr_gsmf_methods_comparison_z0.20_0.30.png]]|[[images/260424/local_odr_gsmf_methods_comparison_z0.30_0.40.png]]|
 
-### Mass Histograms
+### Mass Histograms (Corrected Masses)
 
 |Mass Case|z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|z=0.3-0.4|
 |---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_mass_hist_z0.00_0.10.png]]|[[images/260424/global_odr_mass_hist_z0.10_0.20.png]]|[[images/260424/global_odr_mass_hist_z0.20_0.30.png]]|[[images/260424/global_odr_mass_hist_z0.30_0.40.png]]|
 |Local ODR|[[images/260424/local_odr_mass_hist_z0.00_0.10.png]]|[[images/260424/local_odr_mass_hist_z0.10_0.20.png]]|[[images/260424/local_odr_mass_hist_z0.20_0.30.png]]|[[images/260424/local_odr_mass_hist_z0.30_0.40.png]]|
-
----
----
