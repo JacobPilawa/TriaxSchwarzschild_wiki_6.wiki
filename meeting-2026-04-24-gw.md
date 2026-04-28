@@ -9,6 +9,19 @@
 	* 1/Vmax plus a local forward-model completeness correction.
 * I also compare the baseline Cluver14 WISE stellar masses to two ODR-corrected versions that approximately snap the WISE masses onto the joint K-band mass scale.
 
+## Page Overview
+
+* This page contains three result groups:
+	* baseline/raw GSMF and completeness diagnostics using `Mstar_cluver14_clipped`,
+	* ODR calibration diagnostics (global and local z<0.05 fits to the joint K-band mass),
+	* ODR-corrected GSMF/completeness diagnostics (global and local corrections).
+* For each mass treatment, the same completeness families are compared:
+	* scalar survey completeness,
+	* Pozzetti-style mass completeness,
+	* local forward-model completeness,
+	* 20x20 fine-grid completeness diagnostics.
+* Tables are organized so each row is a diagnostic type and each column is a redshift slice or correction case.
+
 ## How the GSMF is Computed
 
 1. Start from the merged catalog and use `zPhoto_Corr`, `W1`, and a chosen stellar-mass column.
@@ -58,6 +71,25 @@
 * This section uses `Mstar_cluver14_clipped` directly, with no ODR mass correction.
 
 ### Completeness Diagnostics
+
+#### How to read the line-based completeness plots (applies to overlay/line plots below)
+
+* Red/purple curves in `completeness_limits_overlay_mz`:
+	* red = Pozzetti cell-completeness limits,
+	* purple = forward-model recovered-fraction limits,
+	* solid/dashed distinguish different completeness levels (e.g. 90% vs 95%).
+* Black horizontal segments in `completeness_limits_overlay_mz`:
+	* these are coarse-bin Pozzetti 95% thresholds from the 4 broad GSMF redshift bins,
+	* each black segment is drawn at a fixed stellar-mass threshold for one broad bin, from that bin's `z_min` to `z_max`,
+	* they are therefore a coarse/binned version of the finer red Pozzetti curve.
+* Fine-grid cell values (`20x20`):
+	* each cell's fraction is computed directly in that `(M,z)` cell,
+	* Pozzetti cells use faint-end `logM_lim = logM + 0.4*(W1-W1_limit)` statistics,
+	* forward-model cells use local (z<0.05) templates reobserved at the cell/bin redshift and count recovered fraction.
+* `1/Vmax accessible volume fraction` heatmap:
+	* for each galaxy, compute `Vmax_eff/V_shell` in its redshift shell,
+	* the heatmap cell value is the mean of that ratio for galaxies in the cell,
+	* values near 1 mean objects are visible through most of the shell, values near 0 mean strong flux-limit truncation and large 1/Vmax weighting.
 
 |Diagnostic|Broad Grid / Main View|Fine Grid / Secondary View|Additional Check|
 |---|---|---|---|
