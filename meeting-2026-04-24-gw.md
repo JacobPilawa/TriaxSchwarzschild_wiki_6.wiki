@@ -1,14 +1,5 @@
 # Context
 
-* Diagnostic notes for the WISExSuperCOSMOS + 2MPZ merged catalog GSMF/completeness work.
-* The goal here is to compare several levels of correction:
-	* raw volume-count GSMFs,
-	* 1/Vmax GSMFs,
-	* 1/Vmax plus a scalar survey-completeness correction,
-	* 1/Vmax plus a Pozzetti-style mass-completeness correction,
-	* 1/Vmax plus a local forward-model completeness correction.
-* I also compare the baseline Cluver14 WISE stellar masses to two ODR-corrected versions that approximately snap the WISE masses onto the joint K-band mass scale.
-
 ## Page Overview
 
 * This page contains three result groups:
@@ -98,12 +89,16 @@
 
 ### Combined GSMFs Across Redshift Bins
 
+* The plots below show GSMFs computed from the raw masses in this section (no K-band mass correction).
+* The columns compare no correction, 1/Vmax only, and 1/Vmax plus different completeness assumptions.
 |Raw|1/Vmax|1/Vmax + scalar|1/Vmax + Pozzetti|1/Vmax + forward model|
 |---|---|---|---|---|
 |[[images/260424/original_gsmf_all_bins_raw_volume_uncorrected.png]]|[[images/260424/original_gsmf_all_bins_vmax_only.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_survey_completeness.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_pozzetti_cell.png]]|[[images/260424/original_gsmf_all_bins_vmax_plus_forward_model.png]]|
 
 ### Per-Redshift Results
 
+* The plots below show one redshift bin per column for the same raw-mass setup.
+* "Method comparison" overlays all correction choices within each redshift bin; "Mass histogram" shows the underlying mass distributions used for those GSMFs.
 |Diagnostic|z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|z=0.3-0.4|
 |---|---|---|---|---|
 |Method comparison GSMF|[[images/260424/original_gsmf_methods_comparison_z0.00_0.10.png]]|[[images/260424/original_gsmf_methods_comparison_z0.10_0.20.png]]|[[images/260424/original_gsmf_methods_comparison_z0.20_0.30.png]]|[[images/260424/original_gsmf_methods_comparison_z0.30_0.40.png]]|
@@ -131,6 +126,8 @@
 
 ### Combined GSMFs Across Redshift Bins
 
+* The plots below show GSMFs after applying the ODR mass correction for each row (global ODR or local ODR).
+* The columns compare no correction, 1/Vmax only, and 1/Vmax plus different completeness assumptions.
 |Mass Case|Raw|1/Vmax|1/Vmax + scalar|1/Vmax + Pozzetti|1/Vmax + forward model|
 |---|---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_gsmf_all_bins_raw_volume_uncorrected.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_only.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_survey_completeness.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_pozzetti_cell.png]]|[[images/260424/global_odr_gsmf_all_bins_vmax_plus_forward_model.png]]|
@@ -138,6 +135,8 @@
 
 ### Per-Redshift GSMF Method Comparisons
 
+* The plots below show one redshift bin per column for each ODR correction row.
+* Each panel overlays raw, 1/Vmax, and completeness-corrected GSMFs so the impact of each correction can be compared within the same redshift bin.
 |Mass Case|z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|z=0.3-0.4|
 |---|---|---|---|---|
 |Global ODR|[[images/260424/global_odr_gsmf_methods_comparison_z0.00_0.10.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.10_0.20.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.20_0.30.png]]|[[images/260424/global_odr_gsmf_methods_comparison_z0.30_0.40.png]]|
@@ -150,9 +149,5 @@
 |Global ODR|[[images/260424/global_odr_mass_hist_z0.00_0.10.png]]|[[images/260424/global_odr_mass_hist_z0.10_0.20.png]]|[[images/260424/global_odr_mass_hist_z0.20_0.30.png]]|[[images/260424/global_odr_mass_hist_z0.30_0.40.png]]|
 |Local ODR|[[images/260424/local_odr_mass_hist_z0.00_0.10.png]]|[[images/260424/local_odr_mass_hist_z0.10_0.20.png]]|[[images/260424/local_odr_mass_hist_z0.20_0.30.png]]|[[images/260424/local_odr_mass_hist_z0.30_0.40.png]]|
 
-## Notes To Fill In
-
-* Add interpretation of which completeness estimate is most defensible for the paper.
-* Check whether the local forward model is overly conservative at z>0.2.
-* Decide whether to use original, global ODR, or local ODR mass scale as the main result.
-* If possible, improve the selection function with B/R photometry or an explicit WISExSCOS/2MPZ mask/source-origin column.
+---
+---
