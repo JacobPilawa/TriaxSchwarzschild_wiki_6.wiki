@@ -112,6 +112,7 @@
 * The corrected mass is defined by applying this fitted line to the WISE/Cluver14 mass.
 * The global fit uses all galaxies with finite joint K-band masses.
 * The local fit uses only the z<0.05 subset with finite joint K-band masses.
+* Note I have a "local" and "global" ODR -- the only difference is which set of galaxies are used for the fit. In the "local" case, as mentioned above, I limit galaxies to z <0.05 for the ODR fit; in the global case, I use everything. It probably makes most sense physically to use the local fit.
 
 ### ODR Calibration Plots
 
