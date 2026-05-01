@@ -281,3 +281,146 @@ These are counts inside the `logM=7-13` GSMF mass grid.
 * The empirical cell-completeness-weighted GSMF can strongly amplify incomplete bins. I would use it as a diagnostic, not as the headline final GSMF.
 * The mass-cut 1/Vmax result is cleaner: keep 1/Vmax, visually mark/exclude bins below the 95% mass limit, and compare original/local/global mass definitions.
 * The local ODR correction is probably more physically defensible if the K-band calibration is meant to anchor the low-redshift mass scale; the global correction is still useful for bounding the systematic.
+
+---
+
+# Cross-Check Against the 260424 Pipeline
+
+After the fresh `260501_work` run, I compared the saved scripts, tables, and diagnostics against the earlier `260424_work` outputs. The point of this check was to understand why the new GSMFs can look visually different even when the catalog and broad selection are nominally the same.
+
+## Summary of the Difference
+
+The main discrepancy is not a different input sample. In the overlapping redshift bins, the original-mass GSMF has identical object counts:
+
+|z bin|Current `260501` N|Old `260424` N|
+|---|---:|---:|
+|0.0-0.1|2,841,073|2,841,073|
+|0.1-0.2|7,549,001|7,549,001|
+|0.2-0.3|7,405,831|7,405,831|
+|0.3-0.4|1,671,134|1,671,134|
+
+The large visual differences mostly come from bins below the 95% mass-completeness limit, where the 1/Vmax weights are most sensitive to the limiting-redshift prescription.
+
+The old pipeline computed the W1 limiting redshift by observed-magnitude luminosity-distance scaling:
+
+$$
+D_{L,\max} =
+D_L(z_{\rm obs})\,10^{0.2(W1_{\lim}-W1_{\rm obs})}.
+$$
+
+The current pipeline instead prefers the catalog rest-frame W1 absolute magnitude:
+
+$$
+W1_{\lim} = M_{W1,\rm rest} + DM(z_{\lim}).
+$$
+
+The corresponding effective volume in a redshift shell is:
+
+$$
+V_{\max,\rm eff} =
+f_{\rm sky}
+\left[
+V_c\left(\min(z_{\lim},z_{\rm hi})\right)
+- V_c(z_{\rm lo})
+\right].
+$$
+
+Using `W1_abs_rest` usually gives a smaller limiting redshift than the old observed-W1 scaling, especially for faint/low-mass objects near the flux limit. Smaller `z_{\lim}` means smaller `Vmax`, and therefore larger 1/Vmax density estimates:
+
+$$
+\Phi_j =
+\frac{1}{\Delta\log M}
+\sum_{i\in j}
+\frac{1}{V_{\max,\rm eff,i}}.
+$$
+
+That is why the new curves can rise relative to the old curves in the incomplete low-mass regime, while agreeing well in the mass-complete regime.
+
+## Direct GSMF Overlays
+
+The plots below overlay the old `260424` 1/Vmax GSMFs against the current `260501` 1/Vmax GSMFs. The gray squares are the old observed-W1-scaling Vmax result. The colored circles are the current W1-rest-based Vmax result. Faint colored points are below the current 95% mass-completeness limit.
+
+|Original masses|Local ODR masses|Global ODR masses|
+|---|---|---|
+|[[images/260501/compare_260424_gsmf_overlay_original.png]]|[[images/260501/compare_260424_gsmf_overlay_local_odr.png]]|[[images/260501/compare_260424_gsmf_overlay_global_odr.png]]|
+
+The original and global-ODR comparisons are the cleanest because the mass definitions are effectively the same between runs. The local-ODR comparison is less direct, because the definition of the local calibration sample changed:
+
+|Fit|260424 definition|260501 definition|
+|---|---|---|
+|Local ODR|`z<0.05`, 167,021 calibrators|`0<z<0.1`, 627,067 calibrators|
+|Global ODR|all finite K-band masses, 927,524 calibrators|all finite K-band masses, 927,524 calibrators|
+
+## Bin-by-Bin Ratios
+
+These ratio panels show the same point more explicitly. The ratio is:
+
+$$
+R(M,z) =
+\frac{\Phi_{\rm 260501}(M,z)}
+     {\Phi_{\rm 260424}(M,z)}.
+$$
+
+Points below the 95% mass-completeness threshold are faded. In the original and global-ODR cases, the complete bins are essentially at unity; the large ratios are concentrated in low-mass incomplete bins.
+
+|Original masses|Local ODR masses|Global ODR masses|
+|---|---|---|
+|[[images/260501/compare_260424_gsmf_ratio_original.png]]|[[images/260501/compare_260424_gsmf_ratio_local_odr.png]]|[[images/260501/compare_260424_gsmf_ratio_global_odr.png]]|
+
+For the original-mass GSMF, the median current/old 1/Vmax ratios are:
+
+|z bin|Median ratio, all positive bins|Median ratio, complete bins|
+|---|---:|---:|
+|0.0-0.1|1.020|1.000|
+|0.1-0.2|1.000|1.000|
+|0.2-0.3|1.038|1.000|
+|0.3-0.4|1.008|1.000|
+
+For the global-ODR GSMF, the same comparison is also close to unity in the complete regime:
+
+|z bin|Median ratio, all positive bins|Median ratio, complete bins|
+|---|---:|---:|
+|0.0-0.1|1.021|1.000|
+|0.1-0.2|1.003|1.000|
+|0.2-0.3|1.046|1.000|
+|0.3-0.4|1.009|1.000|
+
+The local-ODR ratios are larger because the calibration sample changed from `z<0.05` to `0<z<0.1`, which changes the fitted mass correction itself. That is a definitional change, not a direct Vmax failure.
+
+## Completeness Curves and ODR Parameters
+
+The broad Pozzetti 95% limits agree exactly for the original mass definition in the overlapping bins. This is important: the mass-completeness calculation itself is not driving the discrepancy.
+
+|Completeness thresholds|ODR calibration parameters|
+|---|---|
+|[[images/260501/compare_260424_completeness_threshold_comparison.png]]|[[images/260501/compare_260424_odr_parameter_comparison.png]]|
+
+The global ODR fit is essentially unchanged:
+
+|Fit|Slope|Intercept|N|
+|---|---:|---:|---:|
+|260424 global|1.136891|-1.079176|927,524|
+|260501 global|1.136882|-1.079069|927,524|
+
+The local fit changed because the redshift range changed:
+
+|Fit|Slope|Intercept|N|
+|---|---:|---:|---:|
+|260424 local, `z<0.05`|1.051454|-0.250558|167,021|
+|260501 local, `0<z<0.1`|1.022827|0.106173|627,067|
+
+## Trust Assessment
+
+For the headline GSMF, I would use the current `260501_work` result, but only interpret the bins above the 95% Pozzetti mass-completeness limit. In that regime, the current and old results agree closely for the original and global-ODR masses, and the current run uses the intended `W1_abs_rest` limiting-redshift calculation.
+
+For completeness-weighted diagnostic curves, I would still treat the old `260424_work` machinery as more mature. It contains more physically motivated cell-completeness and forward-model diagnostics. The current empirical cell-completeness correction is useful for stress-testing, but I would not make it the headline curve without porting the older completeness-grid logic into the new pipeline.
+
+The practical interpretation is therefore:
+
+* The apparent GSMF disagreement is mostly a low-mass/incomplete-bin effect.
+* The mass-complete original/global-ODR bins are stable across the two runs.
+* The local-ODR comparison differs partly because "local" changed from `z<0.05` to `0<z<0.1`.
+* The high-redshift `0.4-zmax` bin in the new run has no direct `260424` counterpart and should remain a diagnostic tail unless explicitly promoted.
+
+The most useful next pipeline improvement would be to keep the current W1-rest-based Vmax calculation, but add an old-style observed-W1 Vmax sensitivity curve and port the `260424` cell-completeness / forward-model completeness diagnostics into `260501_work`.
+
