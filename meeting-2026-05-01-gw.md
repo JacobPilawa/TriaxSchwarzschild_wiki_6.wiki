@@ -2,11 +2,7 @@
 
 ## Summary
 
-* I rebuilt the GSMF audit from scratch in `260501_work`, using only the fresh pipeline outputs from that directory.
-* The most important correction relative to the first pass is that the catalog mass columns are **already** in `log10(M*/Msun)`.
-	* In particular, `Mstar_cluver14_clipped`, `LM24_Cap13_Joint_Mstar`, and `LM24_Mass` should not be logged again.
-	* This fixes the earlier failure mode where the GSMF plots had essentially no meaningful curves in the `logM=7-13` mass grid.
-* I compute GSMFs for three mass definitions:
+* Below, I compute GSMFs for three mass definitions:
 	* original Cluver14/WISE mass: `Mstar_cluver14_clipped`,
 	* local ODR correction, fit at `0<z<0.1`,
 	* global ODR correction, fit on every finite K-band comparison mass.
@@ -16,25 +12,9 @@
 	* `0.2-0.3`,
 	* `0.3-0.4`,
 	* `0.4-zmax`, where `zmax=0.576144` in this catalog.
-* The main GSMF estimator is now the 1/Vmax estimator with W1 limiting redshifts, and raw shell-volume counts are retained only as a diagnostic.
-* The final outputs are in:
-	* `work/260501_work/outputs/tables`
-	* `work/260501_work/outputs/plots`
-	* `work/260501_work/main.pdf`
 
-## High-Level Takeaways
-
-* The full parquet catalog has 19,603,967 rows; 19,599,374 have finite positive redshifts and finite W1-rest/mass information.
-* The K-band comparison subset has 927,524 finite `LM24_Cap13_Joint_Mstar` entries.
-* The local ODR fit uses 627,067 galaxies at `0<z<0.1`.
-* The corrected GSMF plots now show visible 1/Vmax curves, uncertainty bars, completeness-limit markers, and the LM24 reference curve.
-* The completeness limits increase with redshift as expected:
-	* original-mass 95% limits go from `logM=9.59` in `z=0.0-0.1` to `logM=10.80` in `z=0.4-0.576`.
-* I would still treat the "cell weighted" GSMF as diagnostic rather than final; the cleaner final candidate is the 1/Vmax GSMF with bins below the 95% mass-completeness limit flagged/excluded.
 
 ---
-
-# Method
 
 ## Mass Definitions and ODR Correction
 
@@ -250,23 +230,23 @@ These are the most useful plots for deciding which correction is actually drivin
 
 These are counts inside the `logM=7-13` GSMF mass grid.
 
-|Mass definition|z bin|N in mass grid|Positive 1/Vmax bins|Complete bins|
-|---|---:|---:|---:|---:|
-|Original|0.0-0.1|2,841,073|54|34|
-|Original|0.1-0.2|7,549,001|36|27|
-|Original|0.2-0.3|7,405,831|28|25|
-|Original|0.3-0.4|1,671,134|24|23|
-|Original|0.4-0.576|128,525|19|22|
-|Local ODR|0.0-0.1|2,842,245|58|31|
-|Local ODR|0.1-0.2|7,549,001|37|24|
-|Local ODR|0.2-0.3|7,405,831|29|22|
-|Local ODR|0.3-0.4|1,671,134|24|19|
-|Local ODR|0.4-0.576|128,525|19|18|
-|Global ODR|0.0-0.1|2,840,360|59|31|
-|Global ODR|0.1-0.2|7,548,998|39|24|
-|Global ODR|0.2-0.3|7,405,830|30|21|
-|Global ODR|0.3-0.4|1,671,133|26|18|
-|Global ODR|0.4-0.576|128,525|21|17|
+|Mass definition|z bin|N in mass grid|
+|---|---:|---:|
+|Original|0.0-0.1|2,841,073|
+|Original|0.1-0.2|7,549,001|
+|Original|0.2-0.3|7,405,831|
+|Original|0.3-0.4|1,671,134|
+|Original|0.4-0.576|128,525|
+|Local ODR|0.0-0.1|2,842,245|
+|Local ODR|0.1-0.2|7,549,001|
+|Local ODR|0.2-0.3|7,405,831|
+|Local ODR|0.3-0.4|1,671,134|
+|Local ODR|0.4-0.576|128,525|
+|Global ODR|0.0-0.1|2,840,360|
+|Global ODR|0.1-0.2|7,548,998|
+|Global ODR|0.2-0.3|7,405,830|
+|Global ODR|0.3-0.4|1,671,133|
+|Global ODR|0.4-0.576|128,525|
 
 ## Validation
 
