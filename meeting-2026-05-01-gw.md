@@ -210,6 +210,8 @@ These are the most useful plots for deciding which correction is actually drivin
 * 1/Vmax with bins below the 95% mass limit removed,
 * 1/Vmax divided by empirical cell completeness.
 
+* **Note, ignore the red curves in here, they are a remnant of some old testing I was doing that I forgot to remove.**
+
 ### Original Masses
 
 |z=0.0-0.1|z=0.1-0.2|z=0.2-0.3|
@@ -283,6 +285,9 @@ These are counts inside the `logM=7-13` GSMF mass grid.
 * The local ODR correction is probably more physically defensible if the K-band calibration is meant to anchor the low-redshift mass scale; the global correction is still useful for bounding the systematic.
 
 ---
+
+
+<details> <summary> This is some extra work, mostly for myself. I had two different GSMF pipelines and wanted to audit them both to make sure they were consistent. These are some of those diagnostics. </summary> 
 
 # Cross-Check Against the 260424 Pipeline
 
@@ -409,18 +414,5 @@ The local fit changed because the redshift range changed:
 |260424 local, `z<0.05`|1.051454|-0.250558|167,021|
 |260501 local, `0<z<0.1`|1.022827|0.106173|627,067|
 
-## Trust Assessment
 
-For the headline GSMF, I would use the current `260501_work` result, but only interpret the bins above the 95% Pozzetti mass-completeness limit. In that regime, the current and old results agree closely for the original and global-ODR masses, and the current run uses the intended `W1_abs_rest` limiting-redshift calculation.
-
-For completeness-weighted diagnostic curves, I would still treat the old `260424_work` machinery as more mature. It contains more physically motivated cell-completeness and forward-model diagnostics. The current empirical cell-completeness correction is useful for stress-testing, but I would not make it the headline curve without porting the older completeness-grid logic into the new pipeline.
-
-The practical interpretation is therefore:
-
-* The apparent GSMF disagreement is mostly a low-mass/incomplete-bin effect.
-* The mass-complete original/global-ODR bins are stable across the two runs.
-* The local-ODR comparison differs partly because "local" changed from `z<0.05` to `0<z<0.1`.
-* The high-redshift `0.4-zmax` bin in the new run has no direct `260424` counterpart and should remain a diagnostic tail unless explicitly promoted.
-
-The most useful next pipeline improvement would be to keep the current W1-rest-based Vmax calculation, but add an old-style observed-W1 Vmax sensitivity curve and port the `260424` cell-completeness / forward-model completeness diagnostics into `260501_work`.
-
+</details>
