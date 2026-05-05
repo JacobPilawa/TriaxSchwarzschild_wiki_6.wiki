@@ -248,15 +248,6 @@ These are counts inside the `logM=7-13` GSMF mass grid.
 |Global ODR|0.3-0.4|1,671,133|
 |Global ODR|0.4-0.576|128,525|
 
-## Validation
-
-* Full catalog row count matches parquet metadata: `19,603,967`.
-* K-band calibration subset is `927,524`, consistent with the expected ~927k scale.
-* The final GSMF tables have no negative densities.
-* The plots were visually checked after fixing the log-mass handling issue.
-* The full research-style report compiles at:
-	* `work/260501_work/main.pdf`
-
 ## Caveats / Next Things to Decide
 
 * The `0.4-zmax` bin is real but should probably be interpreted as a high-redshift diagnostic tail rather than the same kind of clean shell as the lower bins.
